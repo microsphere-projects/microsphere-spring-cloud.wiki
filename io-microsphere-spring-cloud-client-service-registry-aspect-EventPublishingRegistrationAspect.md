@@ -40,7 +40,7 @@ This component is tested and compatible with the following Java versions:
 ```java
 // This advice is triggered automatically when ServiceRegistry.register() is called:
 serviceRegistry.register(registration);
-// A RegistrationPreRegisteredEvent is published before actual registration
+// A RegistrationPreRegisteredEvent is published before the actual registration
 ```
 
 #### `beforeDeregister`
@@ -48,7 +48,7 @@ serviceRegistry.register(registration);
 ```java
 // This advice is triggered automatically when ServiceRegistry.deregister() is called:
 serviceRegistry.deregister(registration);
-// A RegistrationPreDeregisteredEvent is published before actual deregistration
+// A RegistrationPreDeregisteredEvent is published before the actual deregistration
 ```
 
 #### `afterRegister`
@@ -56,7 +56,7 @@ serviceRegistry.deregister(registration);
 ```java
 // This advice is triggered automatically after ServiceRegistry.register() completes:
 serviceRegistry.register(registration);
-// A RegistrationRegisteredEvent is published after successful registration
+// A RegistrationRegisteredEvent is published after the actual registration
 ```
 
 #### `afterDeregister`
@@ -64,13 +64,13 @@ serviceRegistry.register(registration);
 ```java
 // This advice is triggered automatically after ServiceRegistry.deregister() completes:
 serviceRegistry.deregister(registration);
-// A RegistrationDeregisteredEvent is published after successful deregistration
+// A RegistrationDeregisteredEvent is published after the actual deregistration
 ```
 
 #### `setApplicationContext`
 
 ```java
-EventPublishingRegistrationAspect aspect = new EventPublishingRegistrationAspect();
+// Called automatically by Spring's ApplicationContextAware callback:
 aspect.setApplicationContext(applicationContext);
 ```
 
@@ -106,7 +106,7 @@ import io.microsphere.spring.cloud.client.service.registry.aspect.EventPublishin
 | `beforeDeregister` | AOP advice executed before `ServiceRegistry#deregister(Registration)`, publishing a |
 | `afterRegister` | AOP advice executed after `ServiceRegistry#register(Registration)`, publishing a |
 | `afterDeregister` | AOP advice executed after `ServiceRegistry#deregister(Registration)`, publishing a |
-| `setApplicationContext` | {@inheritDoc} |
+| `setApplicationContext` | Sets the `ApplicationContext` used to publish registration events and |
 
 ### Method Details
 
@@ -138,7 +138,7 @@ AOP advice executed before `ServiceRegistry#register(Registration)`, publishing 
 Example Usage:
 <pre>`// This advice is triggered automatically when ServiceRegistry.register() is called:
 serviceRegistry.register(registration);
-// A RegistrationPreRegisteredEvent is published before actual registration
+// A RegistrationPreRegisteredEvent is published before the actual registration
 `</pre>
 
 #### `beforeDeregister`
@@ -155,7 +155,7 @@ AOP advice executed before `ServiceRegistry#deregister(Registration)`, publishin
 Example Usage:
 <pre>`// This advice is triggered automatically when ServiceRegistry.deregister() is called:
 serviceRegistry.deregister(registration);
-// A RegistrationPreDeregisteredEvent is published before actual deregistration
+// A RegistrationPreDeregisteredEvent is published before the actual deregistration
 `</pre>
 
 #### `afterRegister`
@@ -172,7 +172,7 @@ AOP advice executed after `ServiceRegistry#register(Registration)`, publishing a
 Example Usage:
 <pre>`// This advice is triggered automatically after ServiceRegistry.register() completes:
 serviceRegistry.register(registration);
-// A RegistrationRegisteredEvent is published after successful registration
+// A RegistrationRegisteredEvent is published after the actual registration
 `</pre>
 
 #### `afterDeregister`
@@ -189,7 +189,7 @@ AOP advice executed after `ServiceRegistry#deregister(Registration)`, publishing
 Example Usage:
 <pre>`// This advice is triggered automatically after ServiceRegistry.deregister() completes:
 serviceRegistry.deregister(registration);
-// A RegistrationDeregisteredEvent is published after successful deregistration
+// A RegistrationDeregisteredEvent is published after the actual deregistration
 `</pre>
 
 #### `setApplicationContext`
@@ -198,12 +198,13 @@ serviceRegistry.deregister(registration);
 public void setApplicationContext(ApplicationContext applicationContext)
 ```
 
-{@inheritDoc}
+Sets the `ApplicationContext` used to publish registration events and
+to look up `RegistrationCustomizer` instances.
 
 
 
 Example Usage:
-<pre>`EventPublishingRegistrationAspect aspect = new EventPublishingRegistrationAspect();
+<pre>`// Called automatically by Spring's ApplicationContextAware callback:
 aspect.setApplicationContext(applicationContext);
 `</pre>
 

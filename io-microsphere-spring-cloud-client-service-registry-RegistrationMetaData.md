@@ -6,7 +6,19 @@
 
 ## Overview
 
-`RegistrationMetaData` is a class in the `io.microsphere.spring.cloud.client.service.registry` package of the `microsphere-spring-cloud-commons` module.
+A `Map`-based metadata container for `Registration` instances that synchronizes
+metadata changes across all underlying registrations. This class wraps one or more
+`Registration` objects and ensures that any metadata modifications (put, remove, clear)
+are propagated to every registration in a thread-safe manner.
+
+
+
+Example Usage:
+<pre>`RegistrationMetaData metaData = new RegistrationMetaData(ofList(defaultRegistration));
+metaData.put("key", "value");
+String value = metaData.get("key");
+metaData.remove("key");
+`</pre>
 
 ### Declaration
 
@@ -32,6 +44,13 @@ This component is tested and compatible with the following Java versions:
 | Java 25 | ✅ Compatible |
 
 ## Examples
+
+```java
+RegistrationMetaData metaData = new RegistrationMetaData(ofList(defaultRegistration));
+metaData.put("key", "value");
+String value = metaData.get("key");
+metaData.remove("key");
+```
 
 ### Method Examples
 
@@ -366,6 +385,10 @@ Example Usage:
 Collection values = metaData.values();
 boolean hasValue = values.contains("value1"); // true
 `</pre>
+
+## See Also
+
+- `Registration`
 
 ---
 

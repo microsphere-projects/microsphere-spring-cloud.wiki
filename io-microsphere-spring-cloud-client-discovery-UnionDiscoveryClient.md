@@ -8,6 +8,15 @@
 
 The `DiscoveryClient` implementation for a union of the given `DiscoveryClient`
 
+
+
+Example Usage:
+<pre>`// Register UnionDiscoveryClient as a Spring bean, then retrieve merged service instances
+UnionDiscoveryClient unionDiscoveryClient = applicationContext.getBean(UnionDiscoveryClient.class);
+List instances = unionDiscoveryClient.getInstances("test");
+List services = unionDiscoveryClient.getServices();
+`</pre>
+
 ### Declaration
 
 ```java
@@ -33,7 +42,32 @@ This component is tested and compatible with the following Java versions:
 
 ## Examples
 
+```java
+// Register UnionDiscoveryClient as a Spring bean, then retrieve merged service instances
+UnionDiscoveryClient unionDiscoveryClient = applicationContext.getBean(UnionDiscoveryClient.class);
+List<ServiceInstance> instances = unionDiscoveryClient.getInstances("test");
+List<String> services = unionDiscoveryClient.getServices();
+```
+
 ### Method Examples
+
+#### `description`
+
+```java
+String desc = unionDiscoveryClient.description();
+```
+
+#### `getInstances`
+
+```java
+List<ServiceInstance> instances = unionDiscoveryClient.getInstances("test");
+```
+
+#### `getServices`
+
+```java
+List<String> services = unionDiscoveryClient.getServices();
+```
 
 #### `getDiscoveryClients`
 
@@ -41,6 +75,33 @@ This component is tested and compatible with the following Java versions:
 UnionDiscoveryClient unionClient = applicationContext.getBean(UnionDiscoveryClient.class);
 List<DiscoveryClient> clients = unionClient.getDiscoveryClients();
 clients.forEach(c -> System.out.println(c.description()));
+```
+
+#### `getOrder`
+
+```java
+int order = unionDiscoveryClient.getOrder();
+```
+
+#### `afterSingletonsInstantiated`
+
+```java
+// Automatically called by the Spring container after singleton initialization
+unionDiscoveryClient.afterSingletonsInstantiated();
+```
+
+#### `destroy`
+
+```java
+// Automatically called by the Spring container on shutdown
+unionDiscoveryClient.destroy();
+```
+
+#### `setApplicationContext`
+
+```java
+// Automatically called by the Spring container
+unionDiscoveryClient.setApplicationContext(applicationContext);
 ```
 
 ## Usage
@@ -71,16 +132,30 @@ import io.microsphere.spring.cloud.client.discovery.UnionDiscoveryClient;
 
 | Method | Description |
 |--------|-------------|
-| `description` | {@inheritDoc} |
-| `getInstances` | {@inheritDoc} |
-| `getServices` | {@inheritDoc} |
+| `description` | Returns a human-readable description of this `DiscoveryClient`. |
+| `getInstances` | Returns a merged list of `ServiceInstance` objects from all registered |
+| `getServices` | Returns a deduplicated list of service names from all registered `DiscoveryClient` |
 | `getDiscoveryClients` | Returns the sorted list of underlying `DiscoveryClient DiscoveryClients`, excluding |
-| `getOrder` | {@inheritDoc} |
-| `afterSingletonsInstantiated` | {@inheritDoc} |
-| `destroy` | {@inheritDoc} |
-| `setApplicationContext` | {@inheritDoc} |
+| `getOrder` | Returns the order value of this client. This client uses `HIGHEST_PRECEDENCE` |
+| `afterSingletonsInstantiated` | Callback invoked after all singleton beans have been instantiated. Eagerly initializes |
+| `destroy` | Clears the cached list of `DiscoveryClient` instances when this bean is destroyed. |
+| `setApplicationContext` | Sets the `ApplicationContext` used to look up `DiscoveryClient` beans. |
 
 ### Method Details
+
+#### `description`
+
+```java
+public String description()
+```
+
+Returns a human-readable description of this `DiscoveryClient`.
+
+
+
+Example Usage:
+<pre>`String desc = unionDiscoveryClient.description();
+`</pre>
 
 #### `getInstances`
 
@@ -88,10 +163,14 @@ import io.microsphere.spring.cloud.client.discovery.UnionDiscoveryClient;
 public List<ServiceInstance> getInstances(String serviceId)
 ```
 
-{@inheritDoc}
+Returns a merged list of `ServiceInstance` objects from all registered
+`DiscoveryClient` instances for the given service ID.
 
 
-Aggregates service instances from all underlying `DiscoveryClient DiscoveryClients`.
+
+Example Usage:
+<pre>`List instances = unionDiscoveryClient.getInstances("test");
+`</pre>
 
 #### `getServices`
 
@@ -99,10 +178,14 @@ Aggregates service instances from all underlying `DiscoveryClient DiscoveryClien
 public List<String> getServices()
 ```
 
-{@inheritDoc}
+Returns a deduplicated list of service names from all registered `DiscoveryClient`
+instances, preserving insertion order.
 
 
-Returns a deduplicated union of service names from all underlying `DiscoveryClient DiscoveryClients`.
+
+Example Usage:
+<pre>`List services = unionDiscoveryClient.getServices();
+`</pre>
 
 #### `getDiscoveryClients`
 
@@ -122,16 +205,36 @@ List clients = unionClient.getDiscoveryClients();
 clients.forEach(c -> System.out.println(c.description()));
 `</pre>
 
+#### `getOrder`
+
+```java
+public int getOrder()
+```
+
+Returns the order value of this client. This client uses `HIGHEST_PRECEDENCE`
+to ensure it takes priority over other `DiscoveryClient` implementations.
+
+
+
+Example Usage:
+<pre>`int order = unionDiscoveryClient.getOrder();
+`</pre>
+
 #### `afterSingletonsInstantiated`
 
 ```java
 public void afterSingletonsInstantiated()
 ```
 
-{@inheritDoc}
+Callback invoked after all singleton beans have been instantiated. Eagerly initializes
+the internal list of `DiscoveryClient` instances.
 
 
-Eagerly initializes the list of `DiscoveryClient DiscoveryClients` after all singletons are instantiated.
+
+Example Usage:
+<pre>`// Automatically called by the Spring container after singleton initialization
+unionDiscoveryClient.afterSingletonsInstantiated();
+`</pre>
 
 #### `destroy`
 
@@ -139,10 +242,14 @@ Eagerly initializes the list of `DiscoveryClient DiscoveryClients` after all sin
 public void destroy()
 ```
 
-{@inheritDoc}
+Clears the cached list of `DiscoveryClient` instances when this bean is destroyed.
 
 
-Clears the cached list of `DiscoveryClient DiscoveryClients` on bean destruction.
+
+Example Usage:
+<pre>`// Automatically called by the Spring container on shutdown
+unionDiscoveryClient.destroy();
+`</pre>
 
 #### `setApplicationContext`
 
@@ -150,10 +257,14 @@ Clears the cached list of `DiscoveryClient DiscoveryClients` on bean destruction
 public void setApplicationContext(ApplicationContext applicationContext)
 ```
 
-{@inheritDoc}
+Sets the `ApplicationContext` used to look up `DiscoveryClient` beans.
 
 
-Stores the `ApplicationContext` used to look up `DiscoveryClient` beans.
+
+Example Usage:
+<pre>`// Automatically called by the Spring container
+unionDiscoveryClient.setApplicationContext(applicationContext);
+`</pre>
 
 ## See Also
 

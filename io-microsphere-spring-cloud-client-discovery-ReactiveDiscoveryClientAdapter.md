@@ -43,6 +43,34 @@ DiscoveryClient adapter = new ReactiveDiscoveryClientAdapter(reactiveClient);
 List<String> services = adapter.getServices();
 ```
 
+```java
+String desc = adapter.description();
+```
+
+#### `getInstances`
+
+```java
+List<ServiceInstance> instances = adapter.getInstances("test-service");
+```
+
+#### `getServices`
+
+```java
+List<String> services = adapter.getServices();
+```
+
+#### `probe`
+
+```java
+adapter.probe();
+```
+
+#### `getOrder`
+
+```java
+int order = adapter.getOrder();
+```
+
 ## Usage
 
 ### Maven Dependency
@@ -72,10 +100,10 @@ import io.microsphere.spring.cloud.client.discovery.ReactiveDiscoveryClientAdapt
 | Method | Description |
 |--------|-------------|
 | `description` | Create a new `ReactiveDiscoveryClientAdapter` that wraps the given |
-| `getInstances` | {@inheritDoc} |
-| `getServices` | {@inheritDoc} |
-| `probe` | {@inheritDoc} |
-| `getOrder` | {@inheritDoc} |
+| `getInstances` | Returns a blocking list of `ServiceInstance` objects for the given service ID |
+| `getServices` | Returns a blocking list of service names by collecting results from the |
+| `probe` | Delegates to the underlying `ReactiveDiscoveryClient#probe()` method to |
+| `getOrder` | Returns the order value from the underlying `ReactiveDiscoveryClient`. |
 
 ### Method Details
 
@@ -102,11 +130,14 @@ List services = adapter.getServices();
 public List<ServiceInstance> getInstances(String serviceId)
 ```
 
-{@inheritDoc}
+Returns a blocking list of `ServiceInstance` objects for the given service ID
+by collecting results from the underlying `ReactiveDiscoveryClient`.
 
 
-Delegates to `ReactiveDiscoveryClient#getInstances(String)` and collects the
-reactive `Flux` result into a blocking `List`.
+
+Example Usage:
+<pre>`List instances = adapter.getInstances("test-service");
+`</pre>
 
 #### `getServices`
 
@@ -114,11 +145,14 @@ reactive `Flux` result into a blocking `List`.
 public List<String> getServices()
 ```
 
-{@inheritDoc}
+Returns a blocking list of service names by collecting results from the
+underlying `ReactiveDiscoveryClient`.
 
 
-Delegates to `ReactiveDiscoveryClient#getServices()` and collects the
-reactive `Flux` result into a blocking `List`.
+
+Example Usage:
+<pre>`List services = adapter.getServices();
+`</pre>
 
 #### `probe`
 
@@ -126,10 +160,14 @@ reactive `Flux` result into a blocking `List`.
 public void probe()
 ```
 
-{@inheritDoc}
+Delegates to the underlying `ReactiveDiscoveryClient#probe()` method to
+verify the discovery client is operational.
 
 
-Delegates to `ReactiveDiscoveryClient#probe()`.
+
+Example Usage:
+<pre>`adapter.probe();
+`</pre>
 
 #### `getOrder`
 
@@ -137,10 +175,13 @@ Delegates to `ReactiveDiscoveryClient#probe()`.
 public int getOrder()
 ```
 
-{@inheritDoc}
+Returns the order value from the underlying `ReactiveDiscoveryClient`.
 
 
-Delegates to `ReactiveDiscoveryClient#getOrder()`.
+
+Example Usage:
+<pre>`int order = adapter.getOrder();
+`</pre>
 
 ## See Also
 
