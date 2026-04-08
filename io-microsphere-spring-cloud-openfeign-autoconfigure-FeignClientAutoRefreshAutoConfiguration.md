@@ -35,13 +35,6 @@ This component is tested and compatible with the following Java versions:
 
 ### Method Examples
 
-#### `addDefaultRequestInterceptorCustomizer`
-
-```java
-// Automatically registered as a Spring bean; customizes every Feign builder
-FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
-```
-
 #### `onApplicationReadyEvent`
 
 ```java
@@ -54,13 +47,6 @@ onApplicationReadyEvent(applicationReadyEvent);
 ```java
 // Automatically registered as a Spring bean
 FeignComponentRegistry registry = feignClientRegistry(clientProperties, beanFactory);
-```
-
-#### `feignClientSpecificationPostProcessor`
-
-```java
-// Automatically registered as a Spring bean
-FeignClientSpecificationPostProcessor processor = feignClientSpecificationPostProcessor();
 ```
 
 ## Usage
@@ -91,28 +77,10 @@ import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignClientAutoRefres
 
 | Method | Description |
 |--------|-------------|
-| `addDefaultRequestInterceptorCustomizer` | Creates a `FeignBuilderCustomizer` that adds the `NoOpRequestInterceptor` |
 | `onApplicationReadyEvent` | Handles the `ApplicationReadyEvent` to register the |
 | `feignClientRegistry` | Make sure the FeignClientConfigurationChangedListener is registered after the ConfigurationPropertiesRebinder |
-| `feignClientSpecificationPostProcessor` | Creates the `FeignClientSpecificationPostProcessor` bean that injects |
 
 ### Method Details
-
-#### `addDefaultRequestInterceptorCustomizer`
-
-```java
-public FeignBuilderCustomizer addDefaultRequestInterceptorCustomizer()
-```
-
-Creates a `FeignBuilderCustomizer` that adds the `NoOpRequestInterceptor`
-as a default request interceptor to every Feign client builder.
-
-
-
-Example Usage:
-<pre>`// Automatically registered as a Spring bean; customizes every Feign builder
-FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
-`</pre>
 
 #### `onApplicationReadyEvent`
 
@@ -150,23 +118,6 @@ and supports auto-refresh when configuration properties change.
 Example Usage:
 <pre>`// Automatically registered as a Spring bean
 FeignComponentRegistry registry = feignClientRegistry(clientProperties, beanFactory);
-`</pre>
-
-#### `feignClientSpecificationPostProcessor`
-
-```java
-public FeignClientSpecificationPostProcessor feignClientSpecificationPostProcessor()
-```
-
-Creates the `FeignClientSpecificationPostProcessor` bean that injects
-the `io.microsphere.spring.cloud.openfeign.autorefresh.AutoRefreshCapability`
-into default Feign client specifications.
-
-
-
-Example Usage:
-<pre>`// Automatically registered as a Spring bean
-FeignClientSpecificationPostProcessor processor = feignClientSpecificationPostProcessor();
 `</pre>
 
 ## See Also

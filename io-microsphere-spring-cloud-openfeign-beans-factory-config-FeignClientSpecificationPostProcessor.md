@@ -1,8 +1,8 @@
 # FeignClientSpecificationPostProcessor
 
-**Type:** `Class` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.autoconfigure` | **Since:** `0.0.1`
+**Type:** `Class` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.beans.factory.config` | **Since:** `0.0.1`
 
-> **Source:** [`microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/autoconfigure/FeignClientSpecificationPostProcessor.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/autoconfigure/FeignClientSpecificationPostProcessor.java)
+> **Source:** [`microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/beans/factory/config/FeignClientSpecificationPostProcessor.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/beans/factory/config/FeignClientSpecificationPostProcessor.java)
 
 ## Overview
 
@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-public class FeignClientSpecificationPostProcessor extends GenericBeanPostProcessorAdapter<FeignClientSpecification>
+public class FeignClientSpecificationPostProcessor extends GenericBeanPostProcessorAdapter<FeignClientSpecification> implements BeanFactoryAware
 ```
 
 **Author:** 韩超
@@ -50,12 +50,21 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignClientSpecificationPostProcessor;
+import io.microsphere.spring.cloud.openfeign.beans.factory.config.FeignClientSpecificationPostProcessor;
 ```
+
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `setBeanFactory` |  |
 
 ## See Also
 
 - `org.springframework.cloud.openfeign.FeignClientSpecification`
+- `FeignClientSpecificationCustomizer`
 
 ---
 

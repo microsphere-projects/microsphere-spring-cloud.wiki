@@ -51,6 +51,7 @@
 **spring-cloud-openfeign**
 
 - [AutoRefreshCapability](io-microsphere-spring-cloud-openfeign-autorefresh-AutoRefreshCapability)
+- [AutoRefreshCapabilityCustomizer](io-microsphere-spring-cloud-openfeign-autorefresh-AutoRefreshCapabilityCustomizer)
 - [CompositedRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-CompositedRequestInterceptor)
 - [DecoratedContract](io-microsphere-spring-cloud-openfeign-components-DecoratedContract)
 - [DecoratedDecoder](io-microsphere-spring-cloud-openfeign-components-DecoratedDecoder)
@@ -59,10 +60,12 @@
 - [DecoratedFeignComponent](io-microsphere-spring-cloud-openfeign-components-DecoratedFeignComponent)
 - [DecoratedQueryMapEncoder](io-microsphere-spring-cloud-openfeign-components-DecoratedQueryMapEncoder)
 - [DecoratedRetryer](io-microsphere-spring-cloud-openfeign-components-DecoratedRetryer)
-- [EnableFeignAutoRefresh](io-microsphere-spring-cloud-openfeign-autoconfigure-EnableFeignAutoRefresh)
+- [EnableFeignAutoRefresh](io-microsphere-spring-cloud-openfeign-autorefresh-EnableFeignAutoRefresh)
+- [FeignAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignAutoConfiguration)
 - [FeignClientAutoRefreshAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignClientAutoRefreshAutoConfiguration)
 - [FeignClientConfigurationChangedListener](io-microsphere-spring-cloud-openfeign-autorefresh-FeignClientConfigurationChangedListener)
-- [FeignClientSpecificationPostProcessor](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignClientSpecificationPostProcessor)
+- [FeignClientSpecificationCustomizer](io-microsphere-spring-cloud-openfeign-FeignClientSpecificationCustomizer)
+- [FeignClientSpecificationPostProcessor](io-microsphere-spring-cloud-openfeign-beans-factory-config-FeignClientSpecificationPostProcessor)
 - [FeignComponentRegistry](io-microsphere-spring-cloud-openfeign-autorefresh-FeignComponentRegistry)
 - [NoOpRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-NoOpRequestInterceptor)
 - [Refreshable](io-microsphere-spring-cloud-openfeign-components-Refreshable)
