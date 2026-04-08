@@ -19,7 +19,7 @@ public class DecoratedErrorDecoder extends DecoratedFeignComponent<ErrorDecoder>
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.5-SNAPSHOT`
+- **Current Project Version:** `0.2.9-SNAPSHOT`
 
 ## Version Compatibility
 

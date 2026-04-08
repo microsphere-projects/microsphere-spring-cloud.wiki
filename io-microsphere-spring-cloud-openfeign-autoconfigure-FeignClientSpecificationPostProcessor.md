@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-public class FeignClientSpecificationPostProcessor implements BeanPostProcessor
+public class FeignClientSpecificationPostProcessor extends GenericBeanPostProcessorAdapter<FeignClientSpecification>
 ```
 
 **Author:** 韩超
@@ -19,7 +19,7 @@ public class FeignClientSpecificationPostProcessor implements BeanPostProcessor
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.5-SNAPSHOT`
+- **Current Project Version:** `0.2.9-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -30,17 +30,6 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
-
-## Examples
-
-### Method Examples
-
-#### `postProcessAfterInitialization`
-
-```java
-// Invoked automatically by the Spring container during bean post-processing
-Object processed = postProcessAfterInitialization(bean, "default.my-client");
-```
 
 ## Usage
 
@@ -63,32 +52,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignClientSpecificationPostProcessor;
 ```
-
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `postProcessAfterInitialization` | Injects the `AutoRefreshCapability` into default `FeignClientSpecification` |
-
-### Method Details
-
-#### `postProcessAfterInitialization`
-
-```java
-public Object postProcessAfterInitialization(Object bean, String beanName)
-```
-
-Injects the `AutoRefreshCapability` into default `FeignClientSpecification`
-beans after initialization.
-
-
-
-Example Usage:
-<pre>`// Invoked automatically by the Spring container during bean post-processing
-Object processed = postProcessAfterInitialization(bean, "default.my-client");
-`</pre>
 
 ## See Also
 
