@@ -1,17 +1,17 @@
-# FeignClientSpecificationCustomizer
+# SpecificationCustomizer
 
-**Type:** `Interface` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign` | **Since:** `1.0.0`
+**Type:** `Interface` | **Module:** `microsphere-spring-cloud-commons` | **Package:** `io.microsphere.spring.cloud.context.named` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/FeignClientSpecificationCustomizer.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/FeignClientSpecificationCustomizer.java)
+> **Source:** [`microsphere-spring-cloud-commons/src/main/java/io/microsphere/spring/cloud/context/named/SpecificationCustomizer.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-commons/src/main/java/io/microsphere/spring/cloud/context/named/SpecificationCustomizer.java)
 
 ## Overview
 
-The Customizer of `FeignClientSpecification`
+The Customizer of `Specification`
 
 ### Declaration
 
 ```java
-public interface FeignClientSpecificationCustomizer
+public interface SpecificationCustomizer
 ```
 
 **Author:** Mercy
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-spring-cloud-openfeign</artifactId>
+    <artifactId>microsphere-spring-cloud-commons</artifactId>
     <version>${microsphere-spring-cloud.version}</version>
 </dependency>
 ```
@@ -50,12 +50,13 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.spring.cloud.openfeign.FeignClientSpecificationCustomizer;
+import io.microsphere.spring.cloud.context.named.SpecificationCustomizer;
 ```
 
 ## See Also
 
-- `FeignClientSpecification`
+- `Specification`
+- `SpecificationBeanPostProcessor`
 
 ---
 

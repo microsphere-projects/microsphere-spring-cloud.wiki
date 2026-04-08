@@ -6,12 +6,12 @@
 
 ## Overview
 
-The `FeignClientSpecificationCustomizer` class to register the bean of `AutoRefreshCapability`
+The `SpecificationCustomizer` class to register the bean of `AutoRefreshCapability`
 
 ### Declaration
 
 ```java
-class AutoRefreshCapabilityCustomizer implements FeignClientSpecificationCustomizer
+class AutoRefreshCapabilityCustomizer implements SpecificationCustomizer
 ```
 
 **Author:** Mercy

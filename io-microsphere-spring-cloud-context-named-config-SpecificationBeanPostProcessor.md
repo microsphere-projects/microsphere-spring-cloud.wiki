@@ -1,20 +1,20 @@
-# FeignClientSpecificationPostProcessor
+# SpecificationBeanPostProcessor
 
-**Type:** `Class` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.beans.factory.config` | **Since:** `0.0.1`
+**Type:** `Class` | **Module:** `microsphere-spring-cloud-commons` | **Package:** `io.microsphere.spring.cloud.context.named.config` | **Since:** `0.0.1`
 
-> **Source:** [`microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/beans/factory/config/FeignClientSpecificationPostProcessor.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/beans/factory/config/FeignClientSpecificationPostProcessor.java)
+> **Source:** [`microsphere-spring-cloud-commons/src/main/java/io/microsphere/spring/cloud/context/named/config/SpecificationBeanPostProcessor.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-commons/src/main/java/io/microsphere/spring/cloud/context/named/config/SpecificationBeanPostProcessor.java)
 
 ## Overview
 
-`BeanPostProcessor` for `FeignClientSpecification`
+`BeanPostProcessor` for `Specification`
 
 ### Declaration
 
 ```java
-public class FeignClientSpecificationPostProcessor extends GenericBeanPostProcessorAdapter<FeignClientSpecification> implements BeanFactoryAware
+public class SpecificationBeanPostProcessor extends GenericBeanPostProcessorAdapter<Specification> implements BeanFactoryAware
 ```
 
-**Author:** 韩超
+**Author:** Mercy
 
 ## Version Information
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-spring-cloud-openfeign</artifactId>
+    <artifactId>microsphere-spring-cloud-commons</artifactId>
     <version>${microsphere-spring-cloud.version}</version>
 </dependency>
 ```
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.spring.cloud.openfeign.beans.factory.config.FeignClientSpecificationPostProcessor;
+import io.microsphere.spring.cloud.context.named.config.SpecificationBeanPostProcessor;
 ```
 
 ## API Reference
@@ -63,8 +63,7 @@ import io.microsphere.spring.cloud.openfeign.beans.factory.config.FeignClientSpe
 
 ## See Also
 
-- `org.springframework.cloud.openfeign.FeignClientSpecification`
-- `FeignClientSpecificationCustomizer`
+- `SpecificationCustomizer`
 
 ---
 

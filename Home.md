@@ -103,6 +103,18 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 - 🔌 [CommonsPropertyConstants](io-microsphere-spring-cloud-commons-constants-CommonsPropertyConstants) - Interface - Since 1.0.0
 - 🔌 [SpringCloudPropertyConstants](io-microsphere-spring-cloud-commons-constants-SpringCloudPropertyConstants) - Interface - Since 1.0.0
 
+**`io.microsphere.spring.cloud.context.named`**
+
+- 🔌 [SpecificationCustomizer](io-microsphere-spring-cloud-context-named-SpecificationCustomizer) - Interface - Since 1.0.0
+
+**`io.microsphere.spring.cloud.context.named.autoconfigure`**
+
+- 📦 [SpecificationAutoConfiguration](io-microsphere-spring-cloud-context-named-autoconfigure-SpecificationAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.spring.cloud.context.named.config`**
+
+- 📦 [SpecificationBeanPostProcessor](io-microsphere-spring-cloud-context-named-config-SpecificationBeanPostProcessor) - Class - Since 0.0.1
+
 **`io.microsphere.spring.cloud.fault.tolerance.constants`**
 
 - 🔌 [FaultTolerancePropertyConstants](io-microsphere-spring-cloud-fault-tolerance-constants-FaultTolerancePropertyConstants) - Interface - Since 1.0.0
@@ -129,10 +141,6 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 ### microsphere-spring-cloud-openfeign
 
-**`io.microsphere.spring.cloud.openfeign`**
-
-- 🔌 [FeignClientSpecificationCustomizer](io-microsphere-spring-cloud-openfeign-FeignClientSpecificationCustomizer) - Interface - Since 1.0.0
-
 **`io.microsphere.spring.cloud.openfeign.autoconfigure`**
 
 - 📦 [FeignAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignAutoConfiguration) - Class - Since 0.0.1
@@ -145,10 +153,6 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 - 🏷️ [EnableFeignAutoRefresh](io-microsphere-spring-cloud-openfeign-autorefresh-EnableFeignAutoRefresh) - Annotation - Since 0.0.1
 - 📦 [FeignClientConfigurationChangedListener](io-microsphere-spring-cloud-openfeign-autorefresh-FeignClientConfigurationChangedListener) - Class - Since 0.0.1
 - 📦 [FeignComponentRegistry](io-microsphere-spring-cloud-openfeign-autorefresh-FeignComponentRegistry) - Class - Since 0.0.1
-
-**`io.microsphere.spring.cloud.openfeign.beans.factory.config`**
-
-- 📦 [FeignClientSpecificationPostProcessor](io-microsphere-spring-cloud-openfeign-beans-factory-config-FeignClientSpecificationPostProcessor) - Class - Since 0.0.1
 
 **`io.microsphere.spring.cloud.openfeign.components`**
 

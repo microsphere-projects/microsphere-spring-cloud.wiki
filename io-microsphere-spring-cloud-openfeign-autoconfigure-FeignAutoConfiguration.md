@@ -42,13 +42,6 @@ This component is tested and compatible with the following Java versions:
 FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
 ```
 
-#### `feignClientSpecificationPostProcessor`
-
-```java
-// Automatically registered as a Spring bean
-FeignClientSpecificationPostProcessor processor = feignClientSpecificationPostProcessor();
-```
-
 ## Usage
 
 ### Maven Dependency
@@ -78,7 +71,6 @@ import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignAutoConfiguratio
 | Method | Description |
 |--------|-------------|
 | `addDefaultRequestInterceptorCustomizer` | Creates a `FeignBuilderCustomizer` that adds the `NoOpRequestInterceptor` |
-| `feignClientSpecificationPostProcessor` | Creates the `FeignClientSpecificationPostProcessor` bean that injects |
 
 ### Method Details
 
@@ -96,23 +88,6 @@ as a default request interceptor to every Feign client builder.
 Example Usage:
 <pre>`// Automatically registered as a Spring bean; customizes every Feign builder
 FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
-`</pre>
-
-#### `feignClientSpecificationPostProcessor`
-
-```java
-public FeignClientSpecificationPostProcessor feignClientSpecificationPostProcessor()
-```
-
-Creates the `FeignClientSpecificationPostProcessor` bean that injects
-the `io.microsphere.spring.cloud.openfeign.autorefresh.AutoRefreshCapability`
-into default Feign client specifications.
-
-
-
-Example Usage:
-<pre>`// Automatically registered as a Spring bean
-FeignClientSpecificationPostProcessor processor = feignClientSpecificationPostProcessor();
 `</pre>
 
 ---
