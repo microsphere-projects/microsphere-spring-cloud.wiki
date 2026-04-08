@@ -11,7 +11,7 @@ The Customizer of `FeignClientSpecification`
 ### Declaration
 
 ```java
-public interface FeignClientSpecificationCustomizer extends BiConsumer<FeignClientSpecification, String>
+public interface FeignClientSpecificationCustomizer
 ```
 
 **Author:** Mercy
