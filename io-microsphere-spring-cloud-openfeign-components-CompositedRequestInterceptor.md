@@ -126,7 +126,6 @@ Applies all registered `RequestInterceptor` instances to the given
 `RequestTemplate` in order.
 
 
-
 Example Usage:
 <pre>`RequestTemplate template = new RequestTemplate();
 compositedInterceptor.apply(template);
