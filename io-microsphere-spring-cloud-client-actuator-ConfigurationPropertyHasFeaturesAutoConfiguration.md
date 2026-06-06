@@ -31,7 +31,7 @@ microsphere.spring.cloud.features.web.rest-template=org.springframework.web.clie
 
 ### Resulting Beans
 For each module found in the configuration, a `HasFeatures` bean is registered with the name format:
-`HasFeatures.{module-name`} (e.g., `HasFeatures.jdbc`, `HasFeatures.web`).
+`HasFeatures.{module-name`} (e.g., `jdbc.features`, `web.features`).
 
 ### Declaration
 
@@ -95,7 +95,7 @@ String propertyName = getNamedFeaturePropertyName("web", "rest-template");
 ```java
 // For module name "jdbc"
 String beanName = getBeanName("jdbc");
-// Result: "HasFeatures.jdbc"
+// Result: "jdbc.features"
 ```
 
 #### `getQualifierFeatureName`
@@ -149,7 +149,7 @@ public static String getAbstractFeaturePropertyName(String moduleName)
 
 The prefix of the configuration properties for `HasFeatures` : "microsphere.spring.cloud.features."
 /
-public static final String PROPERTY_PREFIX = MICROSPHERE_SPRING_CLOUD_PROPERTY_NAME_PREFIX + "features.";
+public static final String PROPERTY_PREFIX = MICROSPHERE_SPRING_CLOUD_PROPERTY_NAME_PREFIX + NAME + DOT;
 
 /**
 The pattern of the configuration properties for abstract features: "microsphere.spring.cloud.features.{module-name}"
@@ -162,9 +162,9 @@ The pattern of the configuration properties for named features: "microsphere.spr
 public static final String NAMED_FEATURE_PROPERTY_NAME_PATTERN = ABSTRACT_FEATURE_PROPERTY_NAME_PATTERN + DOT + "{}";
 
 /**
-The prefix of the bean name for `HasFeatures` : "HasFeatures."
+The suffix of the bean name for `HasFeatures` : ".features"
 /
-public static final String BEAN_NAME_PREFIX = "HasFeatures.";
+public static final String BEAN_NAME_SUFFIX = DOT + NAME;
 
 private ClassLoader classLoader;
 
@@ -195,7 +195,7 @@ Gets the bean name for `HasFeatures` of the specified module.
 ### Example Usage
 <pre>`// For module name "jdbc"
 String beanName = getBeanName("jdbc");
-// Result: "HasFeatures.jdbc"
+// Result: "jdbc.features"
 `</pre>
 
 #### `getQualifierFeatureName`

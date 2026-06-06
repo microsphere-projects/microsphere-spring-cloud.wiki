@@ -19,6 +19,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 **`io.microsphere.spring.cloud.client.condition`**
 
+- 🏷️ [ConditionalOnFeaturesAvailable](io-microsphere-spring-cloud-client-condition-ConditionalOnFeaturesAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnFeaturesEnabled](io-microsphere-spring-cloud-client-condition-ConditionalOnFeaturesEnabled) - Annotation - Since 1.0.0
 
 **`io.microsphere.spring.cloud.client.discovery`**
