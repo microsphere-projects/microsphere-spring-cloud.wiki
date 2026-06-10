@@ -79,6 +79,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 **`io.microsphere.spring.cloud.client.service.registry.condition`**
 
+- 🏷️ [ConditionalOnAutoServiceRegistrationAvailable](io-microsphere-spring-cloud-client-service-registry-condition-ConditionalOnAutoServiceRegistrationAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnAutoServiceRegistrationEnabled](io-microsphere-spring-cloud-client-service-registry-condition-ConditionalOnAutoServiceRegistrationEnabled) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnMultipleRegistrationEnabled](io-microsphere-spring-cloud-client-service-registry-condition-ConditionalOnMultipleRegistrationEnabled) - Annotation - Since 1.0
 

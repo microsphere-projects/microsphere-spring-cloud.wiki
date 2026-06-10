@@ -4,6 +4,7 @@
 
 - [AbstractServiceRegistrationEndpoint](io-microsphere-spring-cloud-client-service-registry-endpoint-AbstractServiceRegistrationEndpoint)
 - [CommonsPropertyConstants](io-microsphere-spring-cloud-commons-constants-CommonsPropertyConstants)
+- [ConditionalOnAutoServiceRegistrationAvailable](io-microsphere-spring-cloud-client-service-registry-condition-ConditionalOnAutoServiceRegistrationAvailable)
 - [ConditionalOnAutoServiceRegistrationEnabled](io-microsphere-spring-cloud-client-service-registry-condition-ConditionalOnAutoServiceRegistrationEnabled)
 - [ConditionalOnBlockingDiscoveryAvailable](io-microsphere-spring-cloud-client-discovery-condition-ConditionalOnBlockingDiscoveryAvailable)
 - [ConditionalOnFeaturesAvailable](io-microsphere-spring-cloud-client-condition-ConditionalOnFeaturesAvailable)
