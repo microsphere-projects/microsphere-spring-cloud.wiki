@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 ## Project Information
 
-- **Current Version:** `0.2.17-SNAPSHOT`
+- **Current Version:** `0.2.18-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-cloud](https://github.com/microsphere-projects/microsphere-spring-cloud)
@@ -31,6 +31,11 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 - 📦 [DiscoveryClientAutoConfiguration](io-microsphere-spring-cloud-client-discovery-autoconfigure-DiscoveryClientAutoConfiguration) - Class - Since 1.0.0
 - 📦 [ReactiveDiscoveryClientAutoConfiguration](io-microsphere-spring-cloud-client-discovery-autoconfigure-ReactiveDiscoveryClientAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.spring.cloud.client.discovery.condition`**
+
+- 🏷️ [ConditionalOnBlockingDiscoveryAvailable](io-microsphere-spring-cloud-client-discovery-condition-ConditionalOnBlockingDiscoveryAvailable) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnReactiveDiscoveryAvailable](io-microsphere-spring-cloud-client-discovery-condition-ConditionalOnReactiveDiscoveryAvailable) - Annotation - Since 1.0.0
 
 **`io.microsphere.spring.cloud.client.discovery.constants`**
 
