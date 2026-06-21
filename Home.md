@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 ## Project Information
 
-- **Current Version:** `0.2.18-SNAPSHOT`
+- **Current Version:** `0.2.20-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-cloud](https://github.com/microsphere-projects/microsphere-spring-cloud)
@@ -16,6 +16,12 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 **`io.microsphere.spring.cloud.client.actuator`**
 
 - 📦 [ConfigurationPropertyHasFeaturesAutoConfiguration](io-microsphere-spring-cloud-client-actuator-ConfigurationPropertyHasFeaturesAutoConfiguration) - Class - Since 1.0.0
+- 📦 [FeaturesProperties](io-microsphere-spring-cloud-client-actuator-FeaturesProperties) - Class - Since 1.0.0
+- 📦 [FeaturesUtils](io-microsphere-spring-cloud-client-actuator-FeaturesUtils) - Class - Since 1.0.0
+
+**`io.microsphere.spring.cloud.client.actuator.constants`**
+
+- 🔌 [FeaturesConstants](io-microsphere-spring-cloud-client-actuator-constants-FeaturesConstants) - Interface - Since 1.0.0
 
 **`io.microsphere.spring.cloud.client.condition`**
 

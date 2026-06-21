@@ -19,7 +19,7 @@ public class FeignClientConfigurationChangedListener implements ApplicationListe
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.18-SNAPSHOT`
+- **Current Project Version:** `0.2.20-SNAPSHOT`
 
 ## Version Compatibility
 

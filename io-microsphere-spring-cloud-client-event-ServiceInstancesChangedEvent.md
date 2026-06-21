@@ -19,8 +19,8 @@ public class ServiceInstancesChangedEvent extends ApplicationEvent
 
 ## Version Information
 
-- **Introduced in:** `0.2.18-SNAPSHOT` (current)
-- **Current Project Version:** `0.2.18-SNAPSHOT`
+- **Introduced in:** `0.2.20-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.20-SNAPSHOT`
 
 ## Version Compatibility
 
