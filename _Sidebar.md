@@ -29,6 +29,7 @@
 - [MultipleAutoServiceRegistration](io-microsphere-spring-cloud-client-service-registry-MultipleAutoServiceRegistration)
 - [MultipleRegistration](io-microsphere-spring-cloud-client-service-registry-MultipleRegistration)
 - [MultipleServiceRegistry](io-microsphere-spring-cloud-client-service-registry-MultipleServiceRegistry)
+- [NamedFeatureComparator](io-microsphere-spring-cloud-client-actuator-NamedFeatureComparator)
 - [ReactiveDiscoveryClientAdapter](io-microsphere-spring-cloud-client-discovery-ReactiveDiscoveryClientAdapter)
 - [ReactiveDiscoveryClientAutoConfiguration](io-microsphere-spring-cloud-client-discovery-autoconfigure-ReactiveDiscoveryClientAutoConfiguration)
 - [RegistrationCustomizer](io-microsphere-spring-cloud-client-service-registry-RegistrationCustomizer)

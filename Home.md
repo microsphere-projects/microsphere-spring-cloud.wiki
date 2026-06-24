@@ -18,6 +18,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 - 📦 [ConfigurationPropertyHasFeaturesAutoConfiguration](io-microsphere-spring-cloud-client-actuator-ConfigurationPropertyHasFeaturesAutoConfiguration) - Class - Since 1.0.0
 - 📦 [FeaturesProperties](io-microsphere-spring-cloud-client-actuator-FeaturesProperties) - Class - Since 1.0.0
 - 📦 [FeaturesUtils](io-microsphere-spring-cloud-client-actuator-FeaturesUtils) - Class - Since 1.0.0
+- 📦 [NamedFeatureComparator](io-microsphere-spring-cloud-client-actuator-NamedFeatureComparator) - Class - Since 1.0.0
 
 **`io.microsphere.spring.cloud.client.actuator.constants`**
 
