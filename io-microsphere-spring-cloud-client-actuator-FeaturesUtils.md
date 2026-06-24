@@ -64,7 +64,7 @@ String beanName = getHasFeaturesBeanName("jdbc");
 ```java
 // For module name "web" and feature name "rest-template"
 String qualifiedName = getQualifierFeatureName("web", "rest-template");
-// Result: "microsphere.web.rest-template"
+// Result: "web:rest-template"
 ```
 
 ## Usage
@@ -151,7 +151,7 @@ Gets the qualified feature name for a named feature of the specified module.
 ### Example Usage
 <pre>`// For module name "web" and feature name "rest-template"
 String qualifiedName = getQualifierFeatureName("web", "rest-template");
-// Result: "microsphere.web.rest-template"
+// Result: "web:rest-template"
 `</pre>
 
 ## See Also
