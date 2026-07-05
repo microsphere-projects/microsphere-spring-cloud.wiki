@@ -90,7 +90,7 @@ import io.microsphere.spring.cloud.client.service.registry.autoconfigure.SimpleA
 
 ```java
 public Registration registration(
-            @Value("${spring.application.name:default}")
+            @Value(SPRING_APPLICATION_NAME_PLACEHOLDER)
 ```
 
 The property name prefix : "microsphere.spring.cloud.service-registry.auto-registration.simple."
