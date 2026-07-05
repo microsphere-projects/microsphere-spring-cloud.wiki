@@ -19,7 +19,7 @@ public class EventPublishingRegistrationAspect implements ApplicationContextAwar
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -133,9 +133,7 @@ private ObjectProvider registrationCustomizers;
 AOP advice executed before `ServiceRegistry#register(Registration)`, publishing a
 `RegistrationPreRegisteredEvent` and applying `RegistrationCustomizer customizations`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// This advice is triggered automatically when ServiceRegistry.register() is called:
 serviceRegistry.register(registration);
 // A RegistrationPreRegisteredEvent is published before the actual registration
@@ -150,9 +148,7 @@ public void beforeDeregister(ServiceRegistry registry, Registration registration
 AOP advice executed before `ServiceRegistry#deregister(Registration)`, publishing a
 `RegistrationPreDeregisteredEvent`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// This advice is triggered automatically when ServiceRegistry.deregister() is called:
 serviceRegistry.deregister(registration);
 // A RegistrationPreDeregisteredEvent is published before the actual deregistration
@@ -167,9 +163,7 @@ public void afterRegister(ServiceRegistry registry, Registration registration)
 AOP advice executed after `ServiceRegistry#register(Registration)`, publishing a
 `RegistrationRegisteredEvent`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// This advice is triggered automatically after ServiceRegistry.register() completes:
 serviceRegistry.register(registration);
 // A RegistrationRegisteredEvent is published after the actual registration
@@ -184,9 +178,7 @@ public void afterDeregister(ServiceRegistry registry, Registration registration)
 AOP advice executed after `ServiceRegistry#deregister(Registration)`, publishing a
 `RegistrationDeregisteredEvent`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// This advice is triggered automatically after ServiceRegistry.deregister() completes:
 serviceRegistry.deregister(registration);
 // A RegistrationDeregisteredEvent is published after the actual deregistration
@@ -201,9 +193,7 @@ public void setApplicationContext(ApplicationContext applicationContext)
 Sets the `ApplicationContext` used to publish registration events and
 to look up `RegistrationCustomizer` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Called automatically by Spring's ApplicationContextAware callback:
 aspect.setApplicationContext(applicationContext);
 `</pre>

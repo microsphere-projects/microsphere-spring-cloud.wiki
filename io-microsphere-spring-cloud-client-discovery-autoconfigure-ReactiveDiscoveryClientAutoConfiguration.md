@@ -19,7 +19,7 @@ public class ReactiveDiscoveryClientAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -84,9 +84,7 @@ public ReactiveDiscoveryClientAdapter reactiveDiscoveryClientAdapter(ReactiveDis
 Creates a `ReactiveDiscoveryClientAdapter` bean that adapts a
 `ReactiveDiscoveryClient` to the blocking `org.springframework.cloud.client.discovery.DiscoveryClient` interface.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Auto-configured when both reactive and blocking discovery are enabled
 DiscoveryClient client = applicationContext.getBean(ReactiveDiscoveryClientAdapter.class);
 List services = client.getServices();

@@ -19,7 +19,7 @@ public class RegistrationPreRegisteredEvent extends RegistrationEvent
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -91,9 +91,7 @@ public Type getType()
 Create a new `RegistrationPreRegisteredEvent` indicating that a
 `Registration` is about to be registered with the `ServiceRegistry`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ServiceRegistry registry = ...;
 Registration registration = ...;
 RegistrationPreRegisteredEvent event = new RegistrationPreRegisteredEvent(registry, registration);

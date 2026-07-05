@@ -19,7 +19,7 @@ public class MultipleServiceRegistry implements ServiceRegistry<MultipleRegistra
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -137,9 +137,7 @@ Constructs a new `MultipleServiceRegistry` from the given map of bean names
 to `ServiceRegistry` instances. Each registry is mapped to its corresponding
 `Registration` type.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ServiceRegistry simpleRegistry = new InMemoryServiceRegistry();
 MultipleServiceRegistry registry =
     new MultipleServiceRegistry(Map.of("default", simpleRegistry));
@@ -154,9 +152,7 @@ public void deregister(MultipleRegistration registration)
 Deregisters the given `MultipleRegistration` by delegating to each underlying
 `ServiceRegistry` with the corresponding specific `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleServiceRegistry registry = new MultipleServiceRegistry(registriesMap);
 MultipleRegistration registration = new MultipleRegistration(registrations);
 registry.register(registration);
@@ -171,9 +167,7 @@ public void close()
 
 Closes all underlying `ServiceRegistry` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleServiceRegistry registry = new MultipleServiceRegistry(registriesMap);
 registry.close();
 `</pre>
@@ -187,9 +181,7 @@ public void setStatus(MultipleRegistration registration, String status)
 Sets the status of the given `MultipleRegistration` by delegating to each
 underlying `ServiceRegistry` with the corresponding specific `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleServiceRegistry registry = new MultipleServiceRegistry(registriesMap);
 registry.register(registration);
 registry.setStatus(registration, "UP");
@@ -204,9 +196,7 @@ public <T> T getStatus(MultipleRegistration registration)
 Retrieves the status of the given `MultipleRegistration` from the default
 `ServiceRegistry`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleServiceRegistry registry = new MultipleServiceRegistry(registriesMap);
 registry.register(registration);
 registry.setStatus(registration, "UP");

@@ -19,7 +19,7 @@ public class ServiceRegistrationEndpointAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -94,9 +94,7 @@ public ServiceRegistrationEndpoint serviceRegistrationEndpoint()
 
 Creates a `ServiceRegistrationEndpoint` bean for managing service registration via actuator.
 
-
-
-Example Usage:
+### Example Usage
 <pre>{@code
 // The endpoint is auto-configured and accessible at /actuator/serviceRegistration
 
@@ -108,9 +106,7 @@ public ServiceDeregistrationEndpoint serviceDeregistrationEndpoint()
 
 Creates a `ServiceDeregistrationEndpoint` bean for managing service deregistration via actuator.
 
-
-
-Example Usage:
+### Example Usage
 <pre>{@code
 // The endpoint is auto-configured and accessible at /actuator/serviceDeregistration
 

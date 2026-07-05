@@ -19,7 +19,7 @@ public class ReactiveDiscoveryClientAdapter implements DiscoveryClient
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -116,9 +116,7 @@ public String description()
 Create a new `ReactiveDiscoveryClientAdapter` that wraps the given
 `ReactiveDiscoveryClient` as a blocking `DiscoveryClient`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ReactiveDiscoveryClient reactiveClient = new SimpleReactiveDiscoveryClient(properties);
 DiscoveryClient adapter = new ReactiveDiscoveryClientAdapter(reactiveClient);
 List services = adapter.getServices();
@@ -133,9 +131,7 @@ public List<ServiceInstance> getInstances(String serviceId)
 Returns a blocking list of `ServiceInstance` objects for the given service ID
 by collecting results from the underlying `ReactiveDiscoveryClient`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`List instances = adapter.getInstances("test-service");
 `</pre>
 
@@ -148,9 +144,7 @@ public List<String> getServices()
 Returns a blocking list of service names by collecting results from the
 underlying `ReactiveDiscoveryClient`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`List services = adapter.getServices();
 `</pre>
 
@@ -163,9 +157,7 @@ public void probe()
 Delegates to the underlying `ReactiveDiscoveryClient#probe()` method to
 verify the discovery client is operational.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`adapter.probe();
 `</pre>
 
@@ -177,9 +169,7 @@ public int getOrder()
 
 Returns the order value from the underlying `ReactiveDiscoveryClient`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`int order = adapter.getOrder();
 `</pre>
 

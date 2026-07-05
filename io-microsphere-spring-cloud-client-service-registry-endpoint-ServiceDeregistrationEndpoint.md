@@ -19,7 +19,7 @@ public class ServiceDeregistrationEndpoint extends AbstractServiceRegistrationEn
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -84,9 +84,7 @@ public boolean stop()
 Deregisters the service from the `ServiceRegistry` if it is currently running.
 This is a write operation exposed via the `/actuator/serviceDeregistration` endpoint.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Via actuator HTTP POST to /actuator/serviceDeregistration
 ServiceDeregistrationEndpoint endpoint = context.getBean(ServiceDeregistrationEndpoint.class);
 boolean wasRunning = endpoint.stop();

@@ -19,7 +19,7 @@ public class ServiceRegistryAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -113,9 +113,7 @@ public MultipleServiceRegistry multipleServiceRegistry(Map<String, ServiceRegist
 Creates a primary `MultipleServiceRegistry` bean that delegates to all available
 `ServiceRegistry` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>{@code
 
 #### `multipleAutoServiceRegistration`
@@ -129,9 +127,7 @@ public MultipleAutoServiceRegistration multipleAutoServiceRegistration(MultipleR
 Creates a primary `MultipleAutoServiceRegistration` bean that manages auto-registration
 across multiple service registries.
 
-
-
-Example Usage:
+### Example Usage
 <pre>{@code
 
 ---

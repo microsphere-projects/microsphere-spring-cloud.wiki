@@ -19,7 +19,7 @@ public class FeignAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -83,9 +83,7 @@ public FeignBuilderCustomizer addDefaultRequestInterceptorCustomizer()
 Creates a `FeignBuilderCustomizer` that adds the `NoOpRequestInterceptor`
 as a default request interceptor to every Feign client builder.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Automatically registered as a Spring bean; customizes every Feign builder
 FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
 `</pre>

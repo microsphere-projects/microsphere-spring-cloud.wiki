@@ -19,7 +19,7 @@ public class SimpleAutoServiceRegistrationAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -109,9 +109,7 @@ public ServiceRegistry<Registration> serviceRegistry()
 
 Creates an `InMemoryServiceRegistry` bean as the default `ServiceRegistry` implementation.
 
-
-
-Example Usage:
+### Example Usage
 <pre>{@code
 // Auto-configured when no other ServiceRegistry bean is present:
 

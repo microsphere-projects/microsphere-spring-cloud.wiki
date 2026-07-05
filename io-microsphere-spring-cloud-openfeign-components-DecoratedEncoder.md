@@ -19,7 +19,7 @@ public class DecoratedEncoder extends DecoratedFeignComponent<Encoder> implement
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -90,9 +90,7 @@ public void encode(Object object, Type bodyType, RequestTemplate template)
 
 Constructs a `DecoratedEncoder` wrapping the given `Encoder` delegate.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DecoratedEncoder encoder = new DecoratedEncoder(
     "my-client", contextFactory, clientProperties, new Encoder.Default());
 `</pre>

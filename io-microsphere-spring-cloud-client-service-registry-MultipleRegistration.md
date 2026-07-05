@@ -19,7 +19,7 @@ public class MultipleRegistration implements Registration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -153,9 +153,7 @@ Constructs a new `MultipleRegistration` from the given collection of
 `Registration` instances. The last registration in the collection becomes
 the default registration.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DefaultRegistration registration = new DefaultRegistration();
 registration.setServiceId("test-service");
 MultipleRegistration multipleRegistration =
@@ -170,9 +168,7 @@ public String getServiceId()
 
 Returns the service ID from the default `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 String serviceId = multipleRegistration.getServiceId();
 `</pre>
@@ -185,9 +181,7 @@ public String getHost()
 
 Returns the host from the default `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 String host = multipleRegistration.getHost();
 `</pre>
@@ -200,9 +194,7 @@ public int getPort()
 
 Returns the port from the default `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 int port = multipleRegistration.getPort();
 `</pre>
@@ -215,9 +207,7 @@ public boolean isSecure()
 
 Returns whether the default `Registration` is secure.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 boolean secure = multipleRegistration.isSecure();
 `</pre>
@@ -230,9 +220,7 @@ public URI getUri()
 
 Returns the `URI` from the default `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 URI uri = multipleRegistration.getUri();
 `</pre>
@@ -246,9 +234,7 @@ public Registration getDefaultRegistration()
 Returns the aggregated `RegistrationMetaData` that synchronizes metadata
 across all underlying `Registration` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 Map metadata = multipleRegistration.getMetadata();
 `</pre>
@@ -262,9 +248,7 @@ public <T extends Registration> T special(Class<T> specialClass)
 Retrieves a specific `Registration` by its class type. If the specified
 class is `Registration` itself, returns this `MultipleRegistration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`MultipleRegistration multipleRegistration = new MultipleRegistration(registrations);
 DefaultRegistration specific = multipleRegistration.special(DefaultRegistration.class);
 Registration self = multipleRegistration.special(Registration.class);

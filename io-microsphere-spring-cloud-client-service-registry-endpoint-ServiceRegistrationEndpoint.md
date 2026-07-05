@@ -19,7 +19,7 @@ public class ServiceRegistrationEndpoint extends AbstractServiceRegistrationEndp
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -92,9 +92,7 @@ Returns metadata about the current service registration, including application n
 registration details, port, status, and running state.
 This is a read operation exposed via the `/actuator/serviceRegistration` endpoint.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Via actuator HTTP GET to /actuator/serviceRegistration
 ServiceRegistrationEndpoint endpoint = context.getBean(ServiceRegistrationEndpoint.class);
 Map metadata = endpoint.metadata();

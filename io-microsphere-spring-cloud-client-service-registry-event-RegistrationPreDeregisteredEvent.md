@@ -19,7 +19,7 @@ public class RegistrationPreDeregisteredEvent extends RegistrationEvent
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -91,9 +91,7 @@ public Type getType()
 Create a new `RegistrationPreDeregisteredEvent` indicating that a
 `Registration` is about to be deregistered from the `ServiceRegistry`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ServiceRegistry registry = ...;
 Registration registration = ...;
 RegistrationPreDeregisteredEvent event = new RegistrationPreDeregisteredEvent(registry, registration);

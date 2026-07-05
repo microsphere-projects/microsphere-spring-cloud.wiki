@@ -11,9 +11,7 @@ metadata changes across all underlying registrations. This class wraps one or mo
 `Registration` objects and ensures that any metadata modifications (put, remove, clear)
 are propagated to every registration in a thread-safe manner.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(ofList(defaultRegistration));
 metaData.put("key", "value");
 String value = metaData.get("key");
@@ -31,7 +29,7 @@ public final class RegistrationMetaData implements Map<String, String>
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -216,9 +214,7 @@ Constructs a new `RegistrationMetaData` that aggregates metadata from the given
 collection of `Registration` instances. Metadata changes are synchronized across
 all registrations.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DefaultRegistration registration = new DefaultRegistration();
 registration.getMetadata().put("key1", "value1");
 RegistrationMetaData metaData = new RegistrationMetaData(List.of(registration));
@@ -232,9 +228,7 @@ public boolean isEmpty()
 
 Returns whether this metadata map is empty.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 boolean empty = metaData.isEmpty(); // false if registrations have metadata
 `</pre>
@@ -247,9 +241,7 @@ public boolean containsKey(Object key)
 
 Returns whether this metadata contains the specified key.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 boolean hasKey = metaData.containsKey("key1"); // true
 boolean missing = metaData.containsKey("unknown"); // false
@@ -263,9 +255,7 @@ public boolean containsValue(Object value)
 
 Returns whether this metadata contains the specified value.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 boolean hasValue = metaData.containsValue("value1"); // true
 boolean missing = metaData.containsValue("unknown"); // false
@@ -279,9 +269,7 @@ public String get(Object key)
 
 Returns the metadata value associated with the specified key.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 String value = metaData.get("key1"); // "value1"
 String missing = metaData.get("unknown"); // null
@@ -296,9 +284,7 @@ public String put(String key, String value)
 Puts a metadata entry and synchronizes it across all underlying `Registration`
 instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 metaData.put("key4", "value4");
 String value = metaData.get("key4"); // "value4"
@@ -313,9 +299,7 @@ public String remove(Object key)
 Removes the metadata entry for the specified key and synchronizes the removal
 across all underlying `Registration` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 metaData.remove("key1");
 String value = metaData.get("key1"); // null
@@ -330,9 +314,7 @@ public void putAll(Map<? extends String, ? extends String> m)
 Copies all entries from the specified map into this metadata and synchronizes
 them across all underlying `Registration` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 metaData.putAll(Map.of("key4", "value4", "key5", "value5"));
 `</pre>
@@ -346,9 +328,7 @@ public void clear()
 Clears all metadata entries and synchronizes the clearing across all underlying
 `Registration` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 metaData.clear();
 int size = metaData.size(); // 0
@@ -362,9 +342,7 @@ public Set<String> keySet()
 
 Returns an unmodifiable `Set` view of the metadata keys.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 Set keys = metaData.keySet();
 boolean hasKey = keys.contains("key1"); // true
@@ -378,9 +356,7 @@ public Collection<String> values()
 
 Returns an unmodifiable `Collection` view of the metadata values.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RegistrationMetaData metaData = new RegistrationMetaData(registrations);
 Collection values = metaData.values();
 boolean hasValue = values.contains("value1"); // true

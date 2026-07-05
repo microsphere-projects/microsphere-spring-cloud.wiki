@@ -19,7 +19,7 @@ public class ServiceInstanceUtils extends BaseUtils
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -92,9 +92,7 @@ Attach `WebEndpointMapping` metadata to the given `ServiceInstance`.
 The web endpoint mappings are serialized as JSON and stored in the service instance's
 metadata under the `io.microsphere.spring.cloud.client.service.registry.constants.InstanceConstants#WEB_MAPPINGS_METADATA_NAME` key.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ServiceInstance serviceInstance = new DefaultServiceInstance("id", "service", "localhost", 8080, false);
 Collection mappings = new ArrayList<>();
 ServiceInstanceUtils.attachMetadata("/context", serviceInstance, mappings);

@@ -19,7 +19,7 @@ public class WeightedRoundRobin
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -141,9 +141,7 @@ public String getId()
 
 Create a new `WeightedRoundRobin` instance with the given identifier.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setWeight(5);
 `</pre>
@@ -156,9 +154,7 @@ public int getWeight()
 
 Get the current weight of this `WeightedRoundRobin` entry.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setWeight(5);
 int weight = wrr.getWeight(); // 5
@@ -172,9 +168,7 @@ public void setWeight(int weight)
 
 Set the weight for this `WeightedRoundRobin` entry and reset the current counter.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setWeight(10);
 `</pre>
@@ -188,9 +182,7 @@ public long increaseCurrent()
 Increase the current counter by the weight value and return the updated value.
 Used during weighted round-robin selection to accumulate the weight for this entry.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setWeight(5);
 long current = wrr.increaseCurrent(); // 5
@@ -206,9 +198,7 @@ public void sel(int total)
 Subtract the total weight from the current counter after this entry has been selected.
 This is part of the weighted round-robin algorithm to reduce the selected entry's counter.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setWeight(5);
 wrr.increaseCurrent();
@@ -223,9 +213,7 @@ public long getLastUpdate()
 
 Get the timestamp of the last update to this `WeightedRoundRobin` entry.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setLastUpdate(System.currentTimeMillis());
 long lastUpdate = wrr.getLastUpdate();
@@ -239,9 +227,7 @@ public void setLastUpdate(long lastUpdate)
 
 Set the timestamp of the last update to this `WeightedRoundRobin` entry.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`WeightedRoundRobin wrr = new WeightedRoundRobin("server-1");
 wrr.setLastUpdate(System.currentTimeMillis());
 `</pre>

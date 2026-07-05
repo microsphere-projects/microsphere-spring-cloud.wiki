@@ -19,7 +19,7 @@ public class CompositedRequestInterceptor implements RequestInterceptor, Refresh
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -109,9 +109,7 @@ public Set<RequestInterceptor> getRequestInterceptors()
 
 Constructs a `CompositedRequestInterceptor` for the specified Feign client context.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`CompositedRequestInterceptor interceptor =
     new CompositedRequestInterceptor("my-client", beanFactory);
 `</pre>
@@ -124,9 +122,7 @@ public void apply(RequestTemplate template)
 
 Applies all registered `RequestInterceptor` instances to the given
 `RequestTemplate` in order.
-
-
-Example Usage:
+### Example Usage
 <pre>`RequestTemplate template = new RequestTemplate();
 compositedInterceptor.apply(template);
 `</pre>
@@ -140,9 +136,7 @@ public boolean addRequestInterceptor(RequestInterceptor requestInterceptor)
 Adds a `RequestInterceptor` to this composite. Returns `true` if this
 is the first interceptor added (i.e., the composite was previously empty).
 
-
-
-Example Usage:
+### Example Usage
 <pre>`boolean wasFirst = compositedInterceptor.addRequestInterceptor(
     template -> template.header("Authorization", "Bearer token"));
 `</pre>
@@ -157,9 +151,7 @@ Refreshes the set of `RequestInterceptor` instances by re-reading the
 `FeignClientProperties` configuration for request interceptors, default
 headers, and default query parameters.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`compositedInterceptor.refresh();
 `</pre>
 

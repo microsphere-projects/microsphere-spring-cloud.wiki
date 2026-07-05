@@ -19,7 +19,7 @@ public class FeignComponentRegistry
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -126,9 +126,7 @@ public void register(String clientName, List<Refreshable> components)
 
 Returns the Feign component class corresponding to the given configuration key.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Class componentClass = FeignComponentRegistry.getComponentClass("retryer");
 // returns Retryer.class
 `</pre>
@@ -141,9 +139,7 @@ public void register(String clientName, Refreshable component)
 
 Registers a single `Refreshable` component for the specified Feign client.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`registry.register("my-client", decoratedContract);
 `</pre>
 
@@ -156,9 +152,7 @@ public RequestInterceptor registerRequestInterceptor(String clientName, RequestI
 Registers a `RequestInterceptor` for the specified Feign client. Interceptors
 are collected into a `CompositedRequestInterceptor` per client.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RequestInterceptor interceptor = template -> template.header("X-Custom", "value");
 RequestInterceptor result = registry.registerRequestInterceptor("my-client", interceptor);
 `</pre>
@@ -171,9 +165,7 @@ public void refresh(String clientName, String... changedConfigs)
 
 Refreshes the Feign components for the specified client whose configurations have changed.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`registry.refresh("my-client", "retryer", "decoder");
 `</pre>
 
@@ -187,9 +179,7 @@ Refreshes the Feign components for the specified client based on a set of change
 configuration keys. If the default client configuration changed, all registered
 components are refreshed.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Set changed = Set.of("my-client.retryer", "my-client.decoder");
 registry.refresh("my-client", changed);
 `</pre>

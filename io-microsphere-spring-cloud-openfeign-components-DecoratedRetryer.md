@@ -19,7 +19,7 @@ public class DecoratedRetryer extends DecoratedFeignComponent<Retryer> implement
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -94,9 +94,7 @@ public void continueOrPropagate(RetryableException e)
 
 Constructs a `DecoratedRetryer` wrapping the given `Retryer` delegate.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DecoratedRetryer retryer = new DecoratedRetryer(
     "my-client", contextFactory, clientProperties, new Retryer.Default());
 `</pre>

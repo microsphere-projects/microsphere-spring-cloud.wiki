@@ -19,7 +19,7 @@ public class NoOpRequestInterceptor implements RequestInterceptor
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -87,9 +87,7 @@ public void apply(RequestTemplate template)
 A no-operation `RequestInterceptor` that does nothing when applied.
 Used as a placeholder to ensure at least one interceptor is registered.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RequestInterceptor noOp = NoOpRequestInterceptor.INSTANCE;
 noOp.apply(requestTemplate); // does nothing
 `</pre>
@@ -100,9 +98,7 @@ public static final NoOpRequestInterceptor INSTANCE = new NoOpRequestInterceptor
 Applies this interceptor to the given `RequestTemplate`. This implementation
 intentionally performs no operation.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`NoOpRequestInterceptor.INSTANCE.apply(requestTemplate);
 `</pre>
 

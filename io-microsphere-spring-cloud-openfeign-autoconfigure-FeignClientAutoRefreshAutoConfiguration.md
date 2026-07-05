@@ -19,7 +19,7 @@ public class FeignClientAutoRefreshAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -91,9 +91,7 @@ public void onApplicationReadyEvent(ApplicationReadyEvent event)
 Handles the `ApplicationReadyEvent` to register the
 `FeignClientConfigurationChangedListener` after the application is fully initialized.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Invoked automatically by the Spring event system on application ready
 onApplicationReadyEvent(applicationReadyEvent);
 `</pre>
@@ -113,9 +111,7 @@ registerFeignClientConfigurationChangedListener(event);
 Creates the `FeignComponentRegistry` bean that tracks decorated Feign components
 and supports auto-refresh when configuration properties change.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Automatically registered as a Spring bean
 FeignComponentRegistry registry = feignClientRegistry(clientProperties, beanFactory);
 `</pre>

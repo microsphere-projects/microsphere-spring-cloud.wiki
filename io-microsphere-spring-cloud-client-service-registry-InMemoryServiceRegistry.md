@@ -19,7 +19,7 @@ public class InMemoryServiceRegistry implements ServiceRegistry
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -122,9 +122,7 @@ public void register(Registration registration)
 Registers the given `Registration` instance in the in-memory storage,
 keyed by its instance ID.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`InMemoryServiceRegistry registry = new InMemoryServiceRegistry();
 Registration registration = createRegistration();
 registry.register(registration);
@@ -138,9 +136,7 @@ public void deregister(Registration registration)
 
 Removes the given `Registration` instance from the in-memory storage.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`InMemoryServiceRegistry registry = new InMemoryServiceRegistry();
 Registration registration = createRegistration();
 registry.register(registration);
@@ -155,9 +151,7 @@ public void close()
 
 Closes this registry by clearing all stored `Registration` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`InMemoryServiceRegistry registry = new InMemoryServiceRegistry();
 registry.register(registration);
 registry.close();
@@ -172,9 +166,7 @@ public void setStatus(Registration registration, String status)
 Sets the status of the given `Registration` by storing it in
 the registration's metadata under the `_status_` key.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`InMemoryServiceRegistry registry = new InMemoryServiceRegistry();
 registry.register(registration);
 registry.setStatus(registration, "UP");
@@ -188,9 +180,7 @@ public Object getStatus(Registration registration)
 
 Retrieves the status of the given `Registration` from its metadata.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`InMemoryServiceRegistry registry = new InMemoryServiceRegistry();
 registry.register(registration);
 registry.setStatus(registration, "UP");

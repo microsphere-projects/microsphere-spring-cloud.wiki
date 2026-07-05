@@ -19,7 +19,7 @@ public class AutoRefreshCapability implements Capability, ApplicationContextAwar
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -143,9 +143,7 @@ public void setApplicationContext(ApplicationContext applicationContext)
 
 Constructs an `AutoRefreshCapability` with the required dependencies.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`AutoRefreshCapability capability = new AutoRefreshCapability(
     clientProperties, contextFactory, componentRegistry);
 `</pre>
@@ -159,9 +157,7 @@ public Retryer enrich(Retryer retryer)
 Enriches the given `Retryer` by wrapping it in a `DecoratedRetryer`
 that supports auto-refresh on configuration changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Retryer original = new Retryer.Default();
 Retryer enriched = capability.enrich(original);
 `</pre>
@@ -175,9 +171,7 @@ public Contract enrich(Contract contract)
 Enriches the given `Contract` by wrapping it in a `DecoratedContract`
 that supports auto-refresh on configuration changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Contract original = new Contract.Default();
 Contract enriched = capability.enrich(original);
 `</pre>
@@ -191,9 +185,7 @@ public Decoder enrich(Decoder decoder)
 Enriches the given `Decoder` by wrapping it in a `DecoratedDecoder`
 that supports auto-refresh on configuration changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Decoder original = new Decoder.Default();
 Decoder enriched = capability.enrich(original);
 `</pre>
@@ -207,9 +199,7 @@ public Encoder enrich(Encoder encoder)
 Enriches the given `Encoder` by wrapping it in a `DecoratedEncoder`
 that supports auto-refresh on configuration changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Encoder original = new Encoder.Default();
 Encoder enriched = capability.enrich(original);
 `</pre>
@@ -223,9 +213,7 @@ public ErrorDecoder enrich(ErrorDecoder decoder)
 Enriches the given `ErrorDecoder` by wrapping it in a `DecoratedErrorDecoder`
 that supports auto-refresh on configuration changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ErrorDecoder original = new ErrorDecoder.Default();
 ErrorDecoder enriched = capability.enrich(original);
 `</pre>
@@ -239,9 +227,7 @@ public RequestInterceptor enrich(RequestInterceptor requestInterceptor)
 Enriches the given `RequestInterceptor` by registering it in the
 `FeignComponentRegistry` as part of a `io.microsphere.spring.cloud.openfeign.components.CompositedRequestInterceptor`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`RequestInterceptor original = template -> template.header("X-Custom", "value");
 RequestInterceptor enriched = capability.enrich(original);
 `</pre>
@@ -255,9 +241,7 @@ public QueryMapEncoder enrich(QueryMapEncoder queryMapEncoder)
 Enriches the given `QueryMapEncoder` by wrapping it in a `DecoratedQueryMapEncoder`
 that supports auto-refresh on configuration changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`QueryMapEncoder original = new QueryMapEncoder.Default();
 QueryMapEncoder enriched = capability.enrich(original);
 `</pre>

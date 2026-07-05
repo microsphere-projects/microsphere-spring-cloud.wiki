@@ -19,7 +19,7 @@ public class DecoratedErrorDecoder extends DecoratedFeignComponent<ErrorDecoder>
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -90,9 +90,7 @@ public Exception decode(String methodKey, Response response)
 
 Constructs a `DecoratedErrorDecoder` wrapping the given `ErrorDecoder` delegate.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DecoratedErrorDecoder decoder = new DecoratedErrorDecoder(
     "my-client", contextFactory, clientProperties, new ErrorDecoder.Default());
 `</pre>

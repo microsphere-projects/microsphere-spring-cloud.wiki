@@ -19,7 +19,7 @@ public abstract class WebServiceRegistryAutoConfiguration implements Application
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -84,9 +84,7 @@ public final void onApplicationEvent(WebEndpointMappingsReadyEvent event)
 Handles `WebEndpointMappingsReadyEvent` by attaching web endpoint mapping metadata
 to all available `Registration` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// This listener is invoked automatically by the Spring event system:
 // When WebEndpointMappingsReadyEvent is published, metadata is attached
 // to each Registration bean in the ApplicationContext.

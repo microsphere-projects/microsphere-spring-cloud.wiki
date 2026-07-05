@@ -8,9 +8,7 @@
 
 The `DiscoveryClient` implementation for a union of the given `DiscoveryClient`
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Register UnionDiscoveryClient as a Spring bean, then retrieve merged service instances
 UnionDiscoveryClient unionDiscoveryClient = applicationContext.getBean(UnionDiscoveryClient.class);
 List instances = unionDiscoveryClient.getInstances("test");
@@ -28,7 +26,7 @@ public final class UnionDiscoveryClient implements DiscoveryClient, ApplicationC
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -151,9 +149,7 @@ public String description()
 
 Returns a human-readable description of this `DiscoveryClient`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`String desc = unionDiscoveryClient.description();
 `</pre>
 
@@ -166,9 +162,7 @@ public List<ServiceInstance> getInstances(String serviceId)
 Returns a merged list of `ServiceInstance` objects from all registered
 `DiscoveryClient` instances for the given service ID.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`List instances = unionDiscoveryClient.getInstances("test");
 `</pre>
 
@@ -181,9 +175,7 @@ public List<String> getServices()
 Returns a deduplicated list of service names from all registered `DiscoveryClient`
 instances, preserving insertion order.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`List services = unionDiscoveryClient.getServices();
 `</pre>
 
@@ -197,9 +189,7 @@ Returns the sorted list of underlying `DiscoveryClient DiscoveryClients`, exclud
 `CompositeDiscoveryClient` and this instance itself. The list is lazily initialized
 from the `ApplicationContext` on first access and cached for subsequent calls.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`UnionDiscoveryClient unionClient = applicationContext.getBean(UnionDiscoveryClient.class);
 List clients = unionClient.getDiscoveryClients();
 clients.forEach(c -> System.out.println(c.description()));
@@ -214,9 +204,7 @@ public int getOrder()
 Returns the order value of this client. This client uses `HIGHEST_PRECEDENCE`
 to ensure it takes priority over other `DiscoveryClient` implementations.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`int order = unionDiscoveryClient.getOrder();
 `</pre>
 
@@ -229,9 +217,7 @@ public void afterSingletonsInstantiated()
 Callback invoked after all singleton beans have been instantiated. Eagerly initializes
 the internal list of `DiscoveryClient` instances.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Automatically called by the Spring container after singleton initialization
 unionDiscoveryClient.afterSingletonsInstantiated();
 `</pre>
@@ -244,9 +230,7 @@ public void destroy()
 
 Clears the cached list of `DiscoveryClient` instances when this bean is destroyed.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Automatically called by the Spring container on shutdown
 unionDiscoveryClient.destroy();
 `</pre>
@@ -259,9 +243,7 @@ public void setApplicationContext(ApplicationContext applicationContext)
 
 Sets the `ApplicationContext` used to look up `DiscoveryClient` beans.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Automatically called by the Spring container
 unionDiscoveryClient.setApplicationContext(applicationContext);
 `</pre>

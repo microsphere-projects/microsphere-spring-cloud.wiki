@@ -21,7 +21,7 @@ public class SimpleServiceRegistry implements ServiceRegistry<DefaultRegistratio
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -138,9 +138,7 @@ public void register(DefaultRegistration registration)
 Constructs a new `SimpleServiceRegistry` using the given
 `SimpleDiscoveryProperties` to obtain the instances map.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`SimpleDiscoveryProperties properties = new SimpleDiscoveryProperties();
 SimpleServiceRegistry registry = new SimpleServiceRegistry(properties);
 `</pre>
@@ -154,9 +152,7 @@ public void deregister(DefaultRegistration registration)
 Deregisters the given `DefaultRegistration` by removing it from the instances
 list for its service ID.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`SimpleServiceRegistry registry = new SimpleServiceRegistry(properties);
 registry.register(registration);
 registry.deregister(registration);
@@ -170,9 +166,7 @@ public void close()
 
 Closes this registry. This implementation is a no-op.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`SimpleServiceRegistry registry = new SimpleServiceRegistry(properties);
 registry.close();
 `</pre>
@@ -186,9 +180,7 @@ public void setStatus(DefaultRegistration registration, String status)
 Sets the status of the given `DefaultRegistration` by storing it in the
 registration's metadata under the `#STATUS_KEY` key.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`SimpleServiceRegistry registry = new SimpleServiceRegistry(properties);
 registry.register(registration);
 registry.setStatus(registration, "UP");
@@ -202,9 +194,7 @@ public String getStatus(DefaultRegistration registration)
 
 Retrieves the status of the given `DefaultRegistration` from its metadata.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`SimpleServiceRegistry registry = new SimpleServiceRegistry(properties);
 registry.register(registration);
 registry.setStatus(registration, "UP");

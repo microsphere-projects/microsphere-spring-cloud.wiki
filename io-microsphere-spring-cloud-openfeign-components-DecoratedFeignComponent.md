@@ -19,7 +19,7 @@ public abstract class DecoratedFeignComponent<T> implements Refreshable
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -125,9 +125,7 @@ public T delegate()
 
 Constructs a `DecoratedFeignComponent` wrapping the given delegate.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Typically invoked via a subclass constructor
 super(contextId, contextFactory, clientProperties, delegate);
 `</pre>
@@ -141,9 +139,7 @@ public <T> T loadInstanceFromContextFactory(String contextId, Class<T> component
 Loads a component instance of the given type from the `NamedContextFactory`,
 falling back to direct instantiation if the bean is not available.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Decoder decoder = decoratedFeignComponent.loadInstanceFromContextFactory("my-client", Decoder.class);
 `</pre>
 
@@ -155,9 +151,7 @@ public String contextId()
 
 Returns the Feign client context ID associated with this decorated component.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`String id = decoratedFeignComponent.contextId();
 `</pre>
 
@@ -170,9 +164,7 @@ public void refresh()
 Refreshes this component by clearing the delegate, causing the next call to
 `#delegate()` to reload the instance from the context factory.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`decoratedFeignComponent.refresh();
 `</pre>
 
@@ -185,9 +177,7 @@ public FeignClientConfiguration getDefaultConfiguration()
 Returns the Feign component type class used to resolve the delegate implementation.
 Subclasses must implement this to return the appropriate configuration class.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`Class type = decoratedFeignComponent.componentType();
 `</pre>
 
@@ -199,9 +189,7 @@ public FeignClientConfiguration getCurrentConfiguration()
 
 Returns the `FeignClientConfiguration` for the current Feign client context ID.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`FeignClientConfiguration currentConfig = decoratedFeignComponent.getCurrentConfiguration();
 `</pre>
 

@@ -19,7 +19,7 @@ public abstract class AbstractServiceRegistrationEndpoint implements SmartInitia
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -112,9 +112,7 @@ public void afterSingletonsInstantiated()
 Initializes the `Registration`, `ServiceRegistry`, and
 `AbstractAutoServiceRegistration` from available bean providers.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Called automatically by the Spring container after all singletons are instantiated.
 // Ensures registration, serviceRegistry, and serviceRegistration fields are populated.
 `</pre>
@@ -131,9 +129,7 @@ public void onApplicationEvent(WebServerInitializedEvent event)
 Captures the web server port and detects the running state of the
 `AbstractAutoServiceRegistration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`// Called automatically when the embedded web server has been initialized.
 // After this event, the port and running state are available.
 `</pre>
@@ -146,9 +142,7 @@ public void setRunning(boolean running)
 
 Detects whether the given `AbstractAutoServiceRegistration` is currently running.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`boolean running = AbstractServiceRegistrationEndpoint.detectRunning(serviceRegistration);
 `</pre>
 

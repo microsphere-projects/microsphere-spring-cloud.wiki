@@ -19,7 +19,7 @@ public class DecoratedDecoder extends DecoratedFeignComponent<Decoder> implement
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -90,9 +90,7 @@ public Object decode(Response response, Type type)
 
 Constructs a `DecoratedDecoder` wrapping the given `Decoder` delegate.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DecoratedDecoder decoder = new DecoratedDecoder(
     "my-client", contextFactory, clientProperties, new Decoder.Default());
 `</pre>

@@ -19,7 +19,7 @@ public class FeignClientConfigurationChangedListener implements ApplicationListe
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -88,9 +88,7 @@ public void onApplicationEvent(EnvironmentChangeEvent event)
 
 Constructs a listener that refreshes Feign components when the environment changes.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`FeignComponentRegistry registry = ...;
 FeignClientConfigurationChangedListener listener =
     new FeignClientConfigurationChangedListener(registry);

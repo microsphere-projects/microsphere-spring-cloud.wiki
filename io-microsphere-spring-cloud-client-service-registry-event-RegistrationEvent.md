@@ -19,7 +19,7 @@ public abstract class RegistrationEvent extends ApplicationEvent
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -90,9 +90,7 @@ public Registration getSource()
 
 Create a new `RegistrationEvent` with the given `ServiceRegistry` and `Registration`.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`ServiceRegistry registry = ...;
 Registration registration = ...;
 // Typically used through a subclass such as RegistrationRegisteredEvent

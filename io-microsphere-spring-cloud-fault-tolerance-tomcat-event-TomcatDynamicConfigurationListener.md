@@ -20,7 +20,7 @@ public class TomcatDynamicConfigurationListener implements ApplicationListener<E
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -94,9 +94,7 @@ Create a new `TomcatDynamicConfigurationListener` to dynamically reconfigure
 the given `TomcatWebServer` when `EnvironmentChangeEvent EnvironmentChangeEvents`
 are published.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`TomcatWebServer tomcatWebServer = ...;
 ServerProperties serverProperties = ...;
 ConfigurableApplicationContext context = ...;

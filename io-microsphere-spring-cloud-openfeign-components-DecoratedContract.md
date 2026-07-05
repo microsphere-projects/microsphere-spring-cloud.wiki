@@ -19,7 +19,7 @@ public class DecoratedContract extends DecoratedFeignComponent<Contract> impleme
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -90,9 +90,7 @@ public List<MethodMetadata> parseAndValidateMetadata(Class<?> targetType)
 
 Constructs a `DecoratedContract` wrapping the given `Contract` delegate.
 
-
-
-Example Usage:
+### Example Usage
 <pre>`DecoratedContract contract = new DecoratedContract(
     "my-client", contextFactory, clientProperties, new Contract.Default());
 `</pre>
