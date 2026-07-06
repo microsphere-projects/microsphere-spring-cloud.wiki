@@ -65,6 +65,7 @@ import io.microsphere.spring.cloud.context.named.autoconfigure.SpecificationAuto
 
 - `Specification`
 - `SpecificationBeanPostProcessor`
+- `SpecificationCustomizer`
 
 ---
 
