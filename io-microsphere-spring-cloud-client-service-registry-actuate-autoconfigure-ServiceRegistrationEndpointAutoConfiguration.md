@@ -31,28 +31,6 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
-## Examples
-
-### Method Examples
-
-#### `serviceRegistrationEndpoint`
-
-```java
-// The endpoint is auto-configured and accessible at /actuator/serviceRegistration
-@Autowired
-ServiceRegistrationEndpoint endpoint;
-Map<String, Object> metadata = endpoint.metadata();
-```
-
-#### `serviceDeregistrationEndpoint`
-
-```java
-// The endpoint is auto-configured and accessible at /actuator/serviceDeregistration
-@Autowired
-ServiceDeregistrationEndpoint endpoint;
-boolean wasRunning = endpoint.stop();
-```
-
 ## Usage
 
 ### Maven Dependency
@@ -94,10 +72,6 @@ public ServiceRegistrationEndpoint serviceRegistrationEndpoint()
 
 Creates a `ServiceRegistrationEndpoint` bean for managing service registration via actuator.
 
-### Example Usage
-<pre>{@code
-// The endpoint is auto-configured and accessible at /actuator/serviceRegistration
-
 #### `serviceDeregistrationEndpoint`
 
 ```java
@@ -105,10 +79,6 @@ public ServiceDeregistrationEndpoint serviceDeregistrationEndpoint()
 ```
 
 Creates a `ServiceDeregistrationEndpoint` bean for managing service deregistration via actuator.
-
-### Example Usage
-<pre>{@code
-// The endpoint is auto-configured and accessible at /actuator/serviceDeregistration
 
 ## See Also
 
