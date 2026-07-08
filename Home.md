@@ -189,6 +189,15 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 - 📦 [NoOpRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-NoOpRequestInterceptor) - Class - Since 1.0.0
 - 🔌 [Refreshable](io-microsphere-spring-cloud-openfeign-components-Refreshable) - Interface - Since 1.0.0
 
+**`io.microsphere.spring.cloud.openfeign.condition`**
+
+- 🏷️ [ConditionalOnOpenFeignAvailable](io-microsphere-spring-cloud-openfeign-condition-ConditionalOnOpenFeignAvailable) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnOpenFeignEnabled](io-microsphere-spring-cloud-openfeign-condition-ConditionalOnOpenFeignEnabled) - Annotation
+
+**`io.microsphere.spring.cloud.openfeign.constants`**
+
+- 🔌 [FeignConstants](io-microsphere-spring-cloud-openfeign-constants-FeignConstants) - Interface - Since 1.0.0
+
 ## Quick Links
 
 - [Getting Started](https://github.com/microsphere-projects/microsphere-spring-cloud#getting-started)
