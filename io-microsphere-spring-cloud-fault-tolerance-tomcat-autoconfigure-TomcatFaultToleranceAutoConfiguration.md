@@ -31,17 +31,6 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
-## Examples
-
-### Method Examples
-
-#### `onWebServerInitializedEvent`
-
-```java
-// Automatically invoked by Spring when WebServerInitializedEvent is published.
-// The listener is registered as an ApplicationListener on the web application context.
-```
-
 ## Usage
 
 ### Maven Dependency
