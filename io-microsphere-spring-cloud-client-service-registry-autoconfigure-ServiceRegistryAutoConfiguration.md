@@ -31,36 +31,6 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
-## Examples
-
-### Method Examples
-
-#### `multipleRegistration`
-
-```java
-@Autowired
-MultipleRegistration multipleRegistration;
-// Access individual registrations from the composite
-```
-
-#### `multipleServiceRegistry`
-
-```java
-@Autowired
-MultipleServiceRegistry multipleServiceRegistry;
-// Register with all service registries at once
-multipleServiceRegistry.register(registration);
-```
-
-#### `multipleAutoServiceRegistration`
-
-```java
-@Autowired
-MultipleAutoServiceRegistration autoRegistration;
-// Auto-registration is managed by the Spring lifecycle
-boolean running = autoRegistration.isRunning();
-```
-
 ## Usage
 
 ### Maven Dependency
@@ -113,9 +83,6 @@ public MultipleServiceRegistry multipleServiceRegistry(Map<String, ServiceRegist
 Creates a primary `MultipleServiceRegistry` bean that delegates to all available
 `ServiceRegistry` instances.
 
-### Example Usage
-<pre>{@code
-
 #### `multipleAutoServiceRegistration`
 
 ```java
@@ -126,9 +93,6 @@ public MultipleAutoServiceRegistration multipleAutoServiceRegistration(MultipleR
 
 Creates a primary `MultipleAutoServiceRegistration` bean that manages auto-registration
 across multiple service registries.
-
-### Example Usage
-<pre>{@code
 
 ---
 
