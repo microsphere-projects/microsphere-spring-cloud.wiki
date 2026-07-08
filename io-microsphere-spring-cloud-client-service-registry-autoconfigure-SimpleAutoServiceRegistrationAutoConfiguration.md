@@ -31,28 +31,6 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
-## Examples
-
-### Method Examples
-
-#### `registration`
-
-```java
-// Auto-configured via Spring Boot; the bean is available for injection:
-@Autowired
-Registration registration;
-String serviceId = registration.getServiceId();
-```
-
-#### `serviceRegistry`
-
-```java
-// Auto-configured when no other ServiceRegistry bean is present:
-@Autowired
-ServiceRegistry<Registration> serviceRegistry;
-serviceRegistry.register(registration);
-```
-
 ## Usage
 
 ### Maven Dependency
@@ -108,10 +86,6 @@ public ServiceRegistry<Registration> serviceRegistry()
 ```
 
 Creates an `InMemoryServiceRegistry` bean as the default `ServiceRegistry` implementation.
-
-### Example Usage
-<pre>{@code
-// Auto-configured when no other ServiceRegistry bean is present:
 
 ## See Also
 
