@@ -166,28 +166,28 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 **`io.microsphere.spring.cloud.openfeign.autoconfigure`**
 
 - 📦 [FeignAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignAutoConfiguration) - Class
-- 📦 [FeignClientAutoRefreshAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignClientAutoRefreshAutoConfiguration) - Class - Since 0.0.1
+- 📦 [FeignClientAutoRefreshAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignClientAutoRefreshAutoConfiguration) - Class - Since 1.0.0
 
 **`io.microsphere.spring.cloud.openfeign.autorefresh`**
 
-- 📦 [AutoRefreshCapability](io-microsphere-spring-cloud-openfeign-autorefresh-AutoRefreshCapability) - Class - Since 0.0.1
+- 📦 [AutoRefreshCapability](io-microsphere-spring-cloud-openfeign-autorefresh-AutoRefreshCapability) - Class - Since 1.0.0
 - 📦 [AutoRefreshCapabilityCustomizer](io-microsphere-spring-cloud-openfeign-autorefresh-AutoRefreshCapabilityCustomizer) - Class - Since 1.0.0
-- 🏷️ [EnableFeignAutoRefresh](io-microsphere-spring-cloud-openfeign-autorefresh-EnableFeignAutoRefresh) - Annotation - Since 0.0.1
-- 📦 [FeignClientConfigurationChangedListener](io-microsphere-spring-cloud-openfeign-autorefresh-FeignClientConfigurationChangedListener) - Class - Since 0.0.1
-- 📦 [FeignComponentRegistry](io-microsphere-spring-cloud-openfeign-autorefresh-FeignComponentRegistry) - Class - Since 0.0.1
+- 🏷️ [EnableFeignAutoRefresh](io-microsphere-spring-cloud-openfeign-autorefresh-EnableFeignAutoRefresh) - Annotation - Since 1.0.0
+- 📦 [FeignClientConfigurationChangedListener](io-microsphere-spring-cloud-openfeign-autorefresh-FeignClientConfigurationChangedListener) - Class - Since 1.0.0
+- 📦 [FeignComponentRegistry](io-microsphere-spring-cloud-openfeign-autorefresh-FeignComponentRegistry) - Class - Since 1.0.0
 
 **`io.microsphere.spring.cloud.openfeign.components`**
 
-- 📦 [CompositedRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-CompositedRequestInterceptor) - Class - Since 0.0.1
-- 📦 [DecoratedContract](io-microsphere-spring-cloud-openfeign-components-DecoratedContract) - Class - Since 0.0.1
-- 📦 [DecoratedDecoder](io-microsphere-spring-cloud-openfeign-components-DecoratedDecoder) - Class - Since 0.0.1
-- 📦 [DecoratedEncoder](io-microsphere-spring-cloud-openfeign-components-DecoratedEncoder) - Class - Since 0.0.1
-- 📦 [DecoratedErrorDecoder](io-microsphere-spring-cloud-openfeign-components-DecoratedErrorDecoder) - Class - Since 0.0.1
-- 📦 [DecoratedFeignComponent](io-microsphere-spring-cloud-openfeign-components-DecoratedFeignComponent) - Class - Since 0.0.1
-- 📦 [DecoratedQueryMapEncoder](io-microsphere-spring-cloud-openfeign-components-DecoratedQueryMapEncoder) - Class - Since 0.0.1
-- 📦 [DecoratedRetryer](io-microsphere-spring-cloud-openfeign-components-DecoratedRetryer) - Class - Since 0.0.1
-- 📦 [NoOpRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-NoOpRequestInterceptor) - Class - Since 0.0.1
-- 🔌 [Refreshable](io-microsphere-spring-cloud-openfeign-components-Refreshable) - Interface - Since 0.0.1
+- 📦 [CompositedRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-CompositedRequestInterceptor) - Class - Since 1.0.0
+- 📦 [DecoratedContract](io-microsphere-spring-cloud-openfeign-components-DecoratedContract) - Class - Since 1.0.0
+- 📦 [DecoratedDecoder](io-microsphere-spring-cloud-openfeign-components-DecoratedDecoder) - Class - Since 1.0.0
+- 📦 [DecoratedEncoder](io-microsphere-spring-cloud-openfeign-components-DecoratedEncoder) - Class - Since 1.0.0
+- 📦 [DecoratedErrorDecoder](io-microsphere-spring-cloud-openfeign-components-DecoratedErrorDecoder) - Class - Since 1.0.0
+- 📦 [DecoratedFeignComponent](io-microsphere-spring-cloud-openfeign-components-DecoratedFeignComponent) - Class - Since 1.0.0
+- 📦 [DecoratedQueryMapEncoder](io-microsphere-spring-cloud-openfeign-components-DecoratedQueryMapEncoder) - Class - Since 1.0.0
+- 📦 [DecoratedRetryer](io-microsphere-spring-cloud-openfeign-components-DecoratedRetryer) - Class - Since 1.0.0
+- 📦 [NoOpRequestInterceptor](io-microsphere-spring-cloud-openfeign-components-NoOpRequestInterceptor) - Class - Since 1.0.0
+- 🔌 [Refreshable](io-microsphere-spring-cloud-openfeign-components-Refreshable) - Interface - Since 1.0.0
 
 ## Quick Links
 

@@ -1,6 +1,6 @@
 # EnableFeignAutoRefresh
 
-**Type:** `Annotation` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.autorefresh` | **Since:** `0.0.1`
+**Type:** `Annotation` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.autorefresh` | **Since:** `1.0.0`
 
 > **Source:** [`microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/autorefresh/EnableFeignAutoRefresh.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/autorefresh/EnableFeignAutoRefresh.java)
 
@@ -18,7 +18,7 @@ public @interface EnableFeignAutoRefresh
 
 ## Version Information
 
-- **Introduced in:** `0.0.1`
+- **Introduced in:** `1.0.0`
 - **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
