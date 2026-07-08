@@ -11,7 +11,7 @@ The `SpecificationCustomizer` class to register the bean of `AutoRefreshCapabili
 ### Declaration
 
 ```java
-class AutoRefreshCapabilityCustomizer implements SpecificationCustomizer
+public class AutoRefreshCapabilityCustomizer implements SpecificationCustomizer
 ```
 
 **Author:** Mercy

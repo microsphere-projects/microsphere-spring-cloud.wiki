@@ -31,24 +31,6 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
-## Examples
-
-### Method Examples
-
-#### `onApplicationReadyEvent`
-
-```java
-// Invoked automatically by the Spring event system on application ready
-onApplicationReadyEvent(applicationReadyEvent);
-```
-
-#### `feignClientRegistry`
-
-```java
-// Automatically registered as a Spring bean
-FeignComponentRegistry registry = feignClientRegistry(clientProperties, beanFactory);
-```
-
 ## Usage
 
 ### Maven Dependency
@@ -79,6 +61,7 @@ import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignClientAutoRefres
 |--------|-------------|
 | `onApplicationReadyEvent` | Handles the `ApplicationReadyEvent` to register the |
 | `feignClientRegistry` | Make sure the FeignClientConfigurationChangedListener is registered after the ConfigurationPropertiesRebinder |
+| `autoRefreshCapabilityCustomizer` |  |
 
 ### Method Details
 
@@ -90,11 +73,6 @@ public void onApplicationReadyEvent(ApplicationReadyEvent event)
 
 Handles the `ApplicationReadyEvent` to register the
 `FeignClientConfigurationChangedListener` after the application is fully initialized.
-
-### Example Usage
-<pre>`// Invoked automatically by the Spring event system on application ready
-onApplicationReadyEvent(applicationReadyEvent);
-`</pre>
 
 #### `feignClientRegistry`
 
@@ -110,11 +88,6 @@ registerFeignClientConfigurationChangedListener(event);
 /**
 Creates the `FeignComponentRegistry` bean that tracks decorated Feign components
 and supports auto-refresh when configuration properties change.
-
-### Example Usage
-<pre>`// Automatically registered as a Spring bean
-FeignComponentRegistry registry = feignClientRegistry(clientProperties, beanFactory);
-`</pre>
 
 ## See Also
 
