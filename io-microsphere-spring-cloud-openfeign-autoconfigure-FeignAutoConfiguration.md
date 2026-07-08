@@ -1,6 +1,6 @@
 # FeignAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.autoconfigure` | **Since:** `0.0.1`
+**Type:** `Class` | **Module:** `microsphere-spring-cloud-openfeign` | **Package:** `io.microsphere.spring.cloud.openfeign.autoconfigure`
 
 > **Source:** [`microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/autoconfigure/FeignAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-spring-cloud/blob/main/microsphere-spring-cloud-openfeign/src/main/java/io/microsphere/spring/cloud/openfeign/autoconfigure/FeignAutoConfiguration.java)
 
@@ -18,7 +18,7 @@ public class FeignAutoConfiguration
 
 ## Version Information
 
-- **Introduced in:** `0.0.1`
+- **Introduced in:** `0.2.22-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.22-SNAPSHOT`
 
 ## Version Compatibility
@@ -30,17 +30,6 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
-
-## Examples
-
-### Method Examples
-
-#### `addDefaultRequestInterceptorCustomizer`
-
-```java
-// Automatically registered as a Spring bean; customizes every Feign builder
-FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
-```
 
 ## Usage
 
@@ -70,7 +59,7 @@ import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignAutoConfiguratio
 
 | Method | Description |
 |--------|-------------|
-| `addDefaultRequestInterceptorCustomizer` | Creates a `FeignBuilderCustomizer` that adds the `NoOpRequestInterceptor` |
+| `addDefaultRequestInterceptorCustomizer` | The property name for enabling `FeignAutoConfiguration` : "microsphere.spring.cloud.openfeign.enabled" |
 
 ### Method Details
 
@@ -80,13 +69,8 @@ import io.microsphere.spring.cloud.openfeign.autoconfigure.FeignAutoConfiguratio
 public FeignBuilderCustomizer addDefaultRequestInterceptorCustomizer()
 ```
 
-Creates a `FeignBuilderCustomizer` that adds the `NoOpRequestInterceptor`
-as a default request interceptor to every Feign client builder.
-
-### Example Usage
-<pre>`// Automatically registered as a Spring bean; customizes every Feign builder
-FeignBuilderCustomizer customizer = addDefaultRequestInterceptorCustomizer();
-`</pre>
+The property name for enabling `FeignAutoConfiguration` : "microsphere.spring.cloud.openfeign.enabled"
+/
 
 ---
 

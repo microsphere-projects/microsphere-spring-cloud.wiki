@@ -165,7 +165,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 
 **`io.microsphere.spring.cloud.openfeign.autoconfigure`**
 
-- 📦 [FeignAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignAutoConfiguration) - Class - Since 0.0.1
+- 📦 [FeignAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignAutoConfiguration) - Class
 - 📦 [FeignClientAutoRefreshAutoConfiguration](io-microsphere-spring-cloud-openfeign-autoconfigure-FeignClientAutoRefreshAutoConfiguration) - Class - Since 0.0.1
 
 **`io.microsphere.spring.cloud.openfeign.autorefresh`**
