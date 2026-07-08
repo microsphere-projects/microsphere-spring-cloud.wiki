@@ -93,6 +93,7 @@ Welcome to the **Microsphere Spring Cloud** wiki! This documentation is auto-gen
 **`io.microsphere.spring.cloud.client.service.registry.constants`**
 
 - 🔌 [InstanceConstants](io-microsphere-spring-cloud-client-service-registry-constants-InstanceConstants) - Interface - Since 1.0.0
+- 🔌 [ServiceRegistryConstants](io-microsphere-spring-cloud-client-service-registry-constants-ServiceRegistryConstants) - Interface - Since 1.0.0
 
 **`io.microsphere.spring.cloud.client.service.registry.endpoint`**
 

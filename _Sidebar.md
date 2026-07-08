@@ -45,6 +45,7 @@
 - [ServiceRegistrationEndpoint](io-microsphere-spring-cloud-client-service-registry-endpoint-ServiceRegistrationEndpoint)
 - [ServiceRegistrationEndpointAutoConfiguration](io-microsphere-spring-cloud-client-service-registry-actuate-autoconfigure-ServiceRegistrationEndpointAutoConfiguration)
 - [ServiceRegistryAutoConfiguration](io-microsphere-spring-cloud-client-service-registry-autoconfigure-ServiceRegistryAutoConfiguration)
+- [ServiceRegistryConstants](io-microsphere-spring-cloud-client-service-registry-constants-ServiceRegistryConstants)
 - [SimpleAutoServiceRegistration](io-microsphere-spring-cloud-client-service-registry-SimpleAutoServiceRegistration)
 - [SimpleAutoServiceRegistrationAutoConfiguration](io-microsphere-spring-cloud-client-service-registry-autoconfigure-SimpleAutoServiceRegistrationAutoConfiguration)
 - [SimpleServiceRegistry](io-microsphere-spring-cloud-client-service-registry-SimpleServiceRegistry)
