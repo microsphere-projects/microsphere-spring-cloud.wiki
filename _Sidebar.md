@@ -13,7 +13,7 @@
 - [ConditionalOnMultipleRegistrationEnabled](io-microsphere-spring-cloud-client-service-registry-condition-ConditionalOnMultipleRegistrationEnabled)
 - [ConditionalOnReactiveDiscoveryAvailable](io-microsphere-spring-cloud-client-discovery-condition-ConditionalOnReactiveDiscoveryAvailable)
 - [ConditionalOnUtilEnabled](io-microsphere-spring-cloud-commons-condition-ConditionalOnUtilEnabled)
-- [ConfigurationPropertyHasFeaturesAutoConfiguration](io-microsphere-spring-cloud-client-actuator-ConfigurationPropertyHasFeaturesAutoConfiguration)
+- [ConfigurationPropertyHasFeaturesAutoConfiguration](io-microsphere-spring-cloud-client-actuator-autoconfigure-ConfigurationPropertyHasFeaturesAutoConfiguration)
 - [DefaultRegistration](io-microsphere-spring-cloud-client-service-registry-DefaultRegistration)
 - [DiscoveryClientAutoConfiguration](io-microsphere-spring-cloud-client-discovery-autoconfigure-DiscoveryClientAutoConfiguration)
 - [DiscoveryClientConstants](io-microsphere-spring-cloud-client-discovery-constants-DiscoveryClientConstants)
