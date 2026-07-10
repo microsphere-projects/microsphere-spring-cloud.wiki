@@ -29,7 +29,7 @@ public final class RegistrationMetaData implements Map<String, String>
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.22-SNAPSHOT`
+- **Current Project Version:** `0.2.23-SNAPSHOT`
 
 ## Version Compatibility
 

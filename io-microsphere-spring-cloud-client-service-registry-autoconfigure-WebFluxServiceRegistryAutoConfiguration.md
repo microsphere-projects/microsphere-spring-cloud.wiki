@@ -19,7 +19,7 @@ public class WebFluxServiceRegistryAutoConfiguration extends WebServiceRegistryA
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.22-SNAPSHOT`
+- **Current Project Version:** `0.2.23-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -52,6 +52,10 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.spring.cloud.client.service.registry.autoconfigure.WebFluxServiceRegistryAutoConfiguration;
 ```
+
+## See Also
+
+- `io.microsphere.spring.boot.webflux.autoconfigure.WebFluxAutoConfiguration`
 
 ---
 
