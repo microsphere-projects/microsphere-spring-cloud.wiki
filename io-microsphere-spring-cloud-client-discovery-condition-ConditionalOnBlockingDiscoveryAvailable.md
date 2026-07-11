@@ -14,7 +14,7 @@ This annotation combines `ConditionalOnClass` (checking for the presence of `Dis
 `ConditionalOnDiscoveryEnabled`, and `ConditionalOnBlockingDiscoveryEnabled` to ensure that
 the discovery client is both present in the classpath and enabled for blocking operations.
 
-### Example Usage:
+### Example Usage
 <pre>{@code
 
 ### Declaration
@@ -28,7 +28,7 @@ public @interface ConditionalOnBlockingDiscoveryAvailable
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.23-SNAPSHOT`
+- **Current Project Version:** `0.2.24-SNAPSHOT`
 
 ## Version Compatibility
 

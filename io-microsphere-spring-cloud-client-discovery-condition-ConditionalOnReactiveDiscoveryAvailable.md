@@ -17,7 +17,7 @@ This annotation can be used to conditionally enable a bean or configuration only
     - The Reactive Discovery Client class is present on the classpath.
 
 
-### Example Usage:
+### Example Usage
 <pre>{@code
 
 ### Declaration
@@ -31,7 +31,7 @@ public @interface ConditionalOnReactiveDiscoveryAvailable
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.23-SNAPSHOT`
+- **Current Project Version:** `0.2.24-SNAPSHOT`
 
 ## Version Compatibility
 

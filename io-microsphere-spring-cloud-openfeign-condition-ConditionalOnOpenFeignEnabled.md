@@ -26,8 +26,8 @@ public @interface ConditionalOnOpenFeignEnabled
 
 ## Version Information
 
-- **Introduced in:** `0.2.23-SNAPSHOT` (current)
-- **Current Project Version:** `0.2.23-SNAPSHOT`
+- **Introduced in:** `0.2.24-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.24-SNAPSHOT`
 
 ## Version Compatibility
 
