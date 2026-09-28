@@ -19,7 +19,7 @@ public class SpecificationBeanPostProcessor extends GenericBeanPostProcessorAdap
 ## Version Information
 
 - **Introduced in:** `0.0.1`
-- **Current Project Version:** `0.2.25-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 

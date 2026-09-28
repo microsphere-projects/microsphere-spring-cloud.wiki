@@ -19,7 +19,7 @@ public class DecoratedQueryMapEncoder extends DecoratedFeignComponent<QueryMapEn
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.25-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 

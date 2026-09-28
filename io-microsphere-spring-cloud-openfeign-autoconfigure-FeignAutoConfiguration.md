@@ -18,8 +18,8 @@ public class FeignAutoConfiguration
 
 ## Version Information
 
-- **Introduced in:** `0.2.25-SNAPSHOT` (current)
-- **Current Project Version:** `0.2.25-SNAPSHOT`
+- **Introduced in:** `0.2.27-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
