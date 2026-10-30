@@ -6,7 +6,18 @@
 
 ## Overview
 
-`Refreshable` is a interface in the `io.microsphere.spring.cloud.openfeign.components` package of the `microsphere-spring-cloud-openfeign` module.
+A functional interface for components that support refresh/reload operations.
+
+
+
+This interface represents objects that can refresh their state or reload their configuration,
+commonly used in Feign client components that need to adapt to changing configurations.
+
+### Example Usage
+<pre>{@code
+// Implement Refreshable for a component that needs refresh capability
+public class MyFeignClient implements Refreshable {
+    private Object currentConfig;
 
 ### Declaration
 
@@ -31,6 +42,25 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
+## Examples
+
+```java
+// Implement Refreshable for a component that needs refresh capability
+public class MyFeignClient implements Refreshable {
+    private Object currentConfig;
+
+    @Override
+    public void refresh() {
+        // Reload configuration from external source
+        this.currentConfig = loadNewConfiguration();
+    }
+}
+
+// Use refresh on any Refreshable component
+MyFeignClient client = new MyFeignClient();
+client.refresh(); // Trigger a reload
+```
+
 ## Usage
 
 ### Maven Dependency
@@ -52,6 +82,10 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.spring.cloud.openfeign.components.Refreshable;
 ```
+
+## See Also
+
+- `DecoratedFeignComponent`
 
 ---
 

@@ -6,7 +6,26 @@
 
 ## Overview
 
-Default `Registration`
+Default `Registration` implementation for Spring Cloud service instances.
+
+
+
+This class extends `DefaultServiceInstance` and implements the `Registration` interface,
+providing a concrete registration mechanism for services in the Spring Cloud registry.
+
+### Example Usage
+<pre>`// Create a default service instance registration
+Registration registration = new DefaultRegistration(
+    "my-service",
+    "localhost",
+    8080,
+    true,
+    Map.of("version", "1.0.0")
+);
+
+// Use the registration to register the service
+serviceRegistry.register(registration);
+`</pre>
 
 ### Declaration
 
@@ -30,6 +49,22 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
+
+## Examples
+
+```java
+// Create a default service instance registration
+Registration registration = new DefaultRegistration(
+    "my-service",
+    "localhost",
+    8080,
+    true,
+    Map.of("version", "1.0.0")
+);
+
+// Use the registration to register the service
+serviceRegistry.register(registration);
+```
 
 ## Usage
 
@@ -56,6 +91,7 @@ import io.microsphere.spring.cloud.client.service.registry.DefaultRegistration;
 ## See Also
 
 - `DefaultServiceInstance`
+- `Registration`
 
 ---
 
